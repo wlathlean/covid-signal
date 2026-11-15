@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-14T08:55:34.389102+00:00",
+  "generated_at": "2026-11-15T21:48:43.217557+00:00",
   "states": {
     "WA": {
       "name": "Washington",
@@ -18,7 +18,7 @@
           },
           "percentile": 82.4,
           "trend": "Falling",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -349,7 +349,7 @@
           },
           "percentile": 81.9,
           "trend": "Stable",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -571,7 +571,7 @@
           },
           "percentile": 75.0,
           "trend": "Stable",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -735,7 +735,7 @@
           },
           "percentile": 55.2,
           "trend": "Rising",
-          "age_days": 28,
+          "age_days": 29,
           "stale": false,
           "history": [
             {
@@ -1122,7 +1122,7 @@
           },
           "percentile": 86.2,
           "trend": "Stable",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -1453,7 +1453,7 @@
           },
           "percentile": 50.0,
           "trend": "Falling",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -1675,7 +1675,7 @@
           },
           "percentile": 70.0,
           "trend": "Stable",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -1839,7 +1839,7 @@
           },
           "percentile": 10.6,
           "trend": "Falling",
-          "age_days": 28,
+          "age_days": 29,
           "stale": false,
           "history": [
             {
