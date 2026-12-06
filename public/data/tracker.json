@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T10:36:54.651994+00:00",
+  "generated_at": "2026-12-06T23:22:22.580355+00:00",
   "states": {
     "WA": {
       "name": "Washington",
@@ -18,8 +18,8 @@
           },
           "percentile": 77.6,
           "trend": "Stable",
-          "age_days": 14,
-          "stale": false,
+          "age_days": 15,
+          "stale": true,
           "history": [
             {
               "date": "2025-11-29",
@@ -349,7 +349,7 @@
           },
           "percentile": 87.6,
           "trend": "Stable",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -571,7 +571,7 @@
           },
           "percentile": 95.5,
           "trend": "Stable",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -750,7 +750,7 @@
           },
           "percentile": 70.7,
           "trend": "Rising",
-          "age_days": 28,
+          "age_days": 29,
           "stale": false,
           "history": [
             {
@@ -1132,8 +1132,8 @@
           },
           "percentile": 96.7,
           "trend": "Rising",
-          "age_days": 14,
-          "stale": false,
+          "age_days": 15,
+          "stale": true,
           "history": [
             {
               "date": "2025-11-29",
@@ -1463,7 +1463,7 @@
           },
           "percentile": 67.6,
           "trend": "Rising",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -1685,7 +1685,7 @@
           },
           "percentile": 83.3,
           "trend": "Stable",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -1864,7 +1864,7 @@
           },
           "percentile": 55.6,
           "trend": "Rising",
-          "age_days": 28,
+          "age_days": 29,
           "stale": false,
           "history": [
             {
