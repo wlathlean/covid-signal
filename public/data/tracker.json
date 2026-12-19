@@ -1,32 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T07:02:27.193498+00:00",
+  "generated_at": "2026-12-19T07:48:37.613479+00:00",
   "states": {
     "WA": {
       "name": "Washington",
-      "score": 81,
+      "score": 89,
       "level": "Very high",
       "trend": "Rising",
       "metrics": {
         "wastewater": {
           "available": true,
           "latest": {
-            "date": "2026-12-05",
-            "value": 16.66,
+            "date": "2026-12-12",
+            "value": 22.77,
             "sites": 26,
             "population_covered": 3762510
           },
-          "percentile": 86.2,
-          "trend": "Stable",
-          "age_days": 9,
+          "percentile": 97.6,
+          "trend": "Rising",
+          "age_days": 7,
           "stale": false,
           "history": [
-            {
-              "date": "2025-12-13",
-              "value": 1.83,
-              "sites": 27,
-              "population_covered": 3798060
-            },
             {
               "date": "2025-12-20",
               "value": 1.71,
@@ -65,7 +59,7 @@
             },
             {
               "date": "2026-01-31",
-              "value": 3.72,
+              "value": 3.71,
               "sites": 27,
               "population_covered": 3798060
             },
@@ -143,7 +137,7 @@
             },
             {
               "date": "2026-05-02",
-              "value": 2.97,
+              "value": 2.96,
               "sites": 27,
               "population_covered": 3798060
             },
@@ -239,7 +233,7 @@
             },
             {
               "date": "2026-08-22",
-              "value": 10.47,
+              "value": 10.46,
               "sites": 26,
               "population_covered": 3762510
             },
@@ -251,13 +245,13 @@
             },
             {
               "date": "2026-09-05",
-              "value": 18.79,
+              "value": 18.78,
               "sites": 26,
               "population_covered": 3762510
             },
             {
               "date": "2026-09-12",
-              "value": 16.14,
+              "value": 16.13,
               "sites": 26,
               "population_covered": 3762510
             },
@@ -275,7 +269,7 @@
             },
             {
               "date": "2026-10-03",
-              "value": 22.41,
+              "value": 22.4,
               "sites": 25,
               "population_covered": 3754035
             },
@@ -317,19 +311,25 @@
             },
             {
               "date": "2026-11-21",
-              "value": 12.85,
+              "value": 12.84,
               "sites": 25,
               "population_covered": 3747510
             },
             {
               "date": "2026-11-28",
-              "value": 14.9,
+              "value": 16.12,
               "sites": 22,
               "population_covered": 3370180
             },
             {
               "date": "2026-12-05",
-              "value": 16.66,
+              "value": 16.77,
+              "sites": 26,
+              "population_covered": 3762510
+            },
+            {
+              "date": "2026-12-12",
+              "value": 22.77,
               "sites": 26,
               "population_covered": 3762510
             }
@@ -338,24 +338,20 @@
           "reporting_percent": 100,
           "expected_sites": 26,
           "expected_population_covered": 3755010,
-          "latest_available_date": "2026-12-05",
+          "latest_available_date": "2026-12-12",
           "reporting_delayed": false
         },
         "emergency": {
           "available": true,
           "latest": {
-            "date": "2026-12-05",
+            "date": "2026-12-12",
             "value": 1.0
           },
-          "percentile": 87.1,
+          "percentile": 86.7,
           "trend": "Rising",
-          "age_days": 9,
+          "age_days": 7,
           "stale": false,
           "history": [
-            {
-              "date": "2025-12-13",
-              "value": 0.2
-            },
             {
               "date": "2025-12-20",
               "value": 0.2
@@ -559,19 +555,23 @@
             {
               "date": "2026-12-05",
               "value": 1.0
+            },
+            {
+              "date": "2026-12-12",
+              "value": 1.0
             }
           ]
         },
         "hospital": {
           "available": true,
           "latest": {
-            "date": "2026-12-05",
-            "value": 1.64,
-            "reporting_percent": 95.88
+            "date": "2026-12-12",
+            "value": 2.15,
+            "reporting_percent": 94.85
           },
-          "percentile": 69.1,
+          "percentile": 90.0,
           "trend": "Stable",
-          "age_days": 9,
+          "age_days": 7,
           "stale": false,
           "history": [
             {
@@ -743,6 +743,11 @@
               "date": "2026-12-05",
               "value": 1.64,
               "reporting_percent": 95.88
+            },
+            {
+              "date": "2026-12-12",
+              "value": 2.15,
+              "reporting_percent": 94.85
             }
           ]
         },
@@ -753,9 +758,9 @@
             "value": 12.0,
             "provisional": false
           },
-          "percentile": 70.7,
+          "percentile": 69.0,
           "trend": "Rising",
-          "age_days": 37,
+          "age_days": 42,
           "stale": false,
           "history": [
             {
@@ -1010,7 +1015,7 @@
             },
             {
               "date": "2026-10-24",
-              "value": 12.0,
+              "value": 13.0,
               "provisional": false
             },
             {
@@ -1025,207 +1030,201 @@
         "counties": {
           "53000": {
             "name": "All",
-            "emergency": 0.93,
+            "emergency": 1.01,
             "emergency_trend": "Increasing",
             "hsa": "All",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           }
         },
         "wastewater_counties": {
-          "Yakima": {
-            "value": 17.48,
+          "Benton": {
+            "value": 2.16,
             "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Whitman": {
-            "value": 10.48,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Walla Walla": {
-            "value": 11.7,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Thurston": {
-            "value": 12.12,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Spokane": {
-            "value": 44.42,
-            "sites": 2,
-            "date": "2026-12-05"
-          },
-          "Snohomish": {
-            "value": 7.48,
-            "sites": 7,
-            "date": "2026-12-05"
-          },
-          "Island": {
-            "value": 19.42,
-            "sites": 2,
-            "date": "2026-12-05"
-          },
-          "King": {
-            "value": 13.49,
-            "sites": 3,
-            "date": "2026-12-05"
-          },
-          "Skagit": {
-            "value": 8.03,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Pierce": {
-            "value": 20.12,
-            "sites": 3,
-            "date": "2026-12-05"
-          },
-          "Kittitas": {
-            "value": 10.45,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Jefferson": {
-            "value": 28.05,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Grant": {
-            "value": 12.84,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Franklin": {
-            "value": 19.3,
-            "sites": 1,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "Clark": {
-            "value": 14.28,
+            "value": 16.77,
             "sites": 3,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "Benton": {
-            "value": 23.19,
+          "Franklin": {
+            "value": 14.9,
             "sites": 1,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
+          },
+          "Grant": {
+            "value": 12.45,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Island": {
+            "value": 13.51,
+            "sites": 2,
+            "date": "2026-12-12"
+          },
+          "Jefferson": {
+            "value": 25.15,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "King": {
+            "value": 21.33,
+            "sites": 3,
+            "date": "2026-12-12"
+          },
+          "Pierce": {
+            "value": 19.84,
+            "sites": 3,
+            "date": "2026-12-12"
+          },
+          "Snohomish": {
+            "value": 19.74,
+            "sites": 7,
+            "date": "2026-12-12"
+          },
+          "Kittitas": {
+            "value": 14.19,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Walla Walla": {
+            "value": 20.66,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Thurston": {
+            "value": 16.77,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Spokane": {
+            "value": 58.76,
+            "sites": 2,
+            "date": "2026-12-12"
+          },
+          "Skagit": {
+            "value": 5.37,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Yakima": {
+            "value": 29.14,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Whitman": {
+            "value": 6.04,
+            "sites": 1,
+            "date": "2026-12-12"
           }
         },
         "wastewater_summary": {
-          "date": "2026-12-05",
+          "date": "2026-12-12",
           "sites": 26,
           "population_covered": 3762510,
           "reporting_complete": true,
           "reporting_percent": 100,
           "expected_sites": 26,
           "expected_population_covered": 3755010,
-          "latest_available_date": "2026-12-05",
+          "latest_available_date": "2026-12-12",
           "reporting_delayed": false
         }
       }
     },
     "TX": {
       "name": "Texas",
-      "score": 71,
+      "score": 70,
       "level": "High",
       "trend": "Rising",
       "metrics": {
         "wastewater": {
           "available": true,
           "latest": {
-            "date": "2026-12-05",
-            "value": 10.89,
-            "sites": 39,
-            "population_covered": 7288714
+            "date": "2026-12-12",
+            "value": 10.15,
+            "sites": 46,
+            "population_covered": 8434045
           },
-          "percentile": 89.0,
-          "trend": "Rising",
-          "age_days": 9,
+          "percentile": 87.1,
+          "trend": "Stable",
+          "age_days": 7,
           "stale": false,
           "history": [
             {
-              "date": "2025-12-13",
-              "value": 3.7,
-              "sites": 70,
-              "population_covered": 14866248
-            },
-            {
               "date": "2025-12-20",
-              "value": 2.86,
+              "value": 2.78,
               "sites": 67,
               "population_covered": 11611791
             },
             {
               "date": "2025-12-27",
-              "value": 2.97,
+              "value": 2.83,
               "sites": 46,
               "population_covered": 5151233
             },
             {
               "date": "2026-01-03",
-              "value": 3.6,
+              "value": 3.23,
               "sites": 47,
               "population_covered": 5199983
             },
             {
               "date": "2026-01-10",
-              "value": 9.08,
+              "value": 9.04,
               "sites": 66,
               "population_covered": 13733881
             },
             {
               "date": "2026-01-17",
-              "value": 8.11,
+              "value": 8.09,
               "sites": 68,
               "population_covered": 13797591
             },
             {
               "date": "2026-01-24",
-              "value": 7.79,
+              "value": 7.71,
               "sites": 62,
               "population_covered": 13704711
             },
             {
               "date": "2026-01-31",
-              "value": 5.82,
+              "value": 5.76,
               "sites": 80,
               "population_covered": 13079299
             },
             {
               "date": "2026-02-07",
-              "value": 4.06,
+              "value": 3.9,
               "sites": 90,
               "population_covered": 14686446
             },
             {
               "date": "2026-02-14",
-              "value": 7.49,
+              "value": 7.37,
               "sites": 93,
               "population_covered": 14804114
             },
             {
               "date": "2026-02-21",
-              "value": 6.23,
+              "value": 6.12,
               "sites": 89,
               "population_covered": 14592391
             },
             {
               "date": "2026-02-28",
-              "value": 6.16,
+              "value": 6.03,
               "sites": 85,
               "population_covered": 14402983
             },
             {
               "date": "2026-03-07",
-              "value": 5.41,
+              "value": 5.36,
               "sites": 60,
               "population_covered": 13588386
             },
             {
               "date": "2026-03-14",
-              "value": 3.69,
+              "value": 3.63,
               "sites": 71,
               "population_covered": 13820090
             },
@@ -1237,7 +1236,7 @@
             },
             {
               "date": "2026-03-28",
-              "value": 4.12,
+              "value": 4.03,
               "sites": 72,
               "population_covered": 13816460
             },
@@ -1255,69 +1254,69 @@
             },
             {
               "date": "2026-04-18",
-              "value": 2.11,
+              "value": 2.08,
               "sites": 103,
               "population_covered": 14928888
             },
             {
               "date": "2026-04-25",
-              "value": 2.2,
+              "value": 2.15,
               "sites": 95,
               "population_covered": 14787092
             },
             {
               "date": "2026-05-02",
-              "value": 3.18,
+              "value": 3.11,
               "sites": 103,
               "population_covered": 14810376
             },
             {
               "date": "2026-05-09",
-              "value": 1.65,
+              "value": 1.56,
               "sites": 74,
               "population_covered": 8860187
             },
             {
               "date": "2026-05-16",
-              "value": 1.82,
+              "value": 1.69,
               "sites": 76,
               "population_covered": 8815332
             },
             {
               "date": "2026-05-23",
-              "value": 1.61,
+              "value": 1.57,
               "sites": 62,
               "population_covered": 12607008
             },
             {
               "date": "2026-05-30",
-              "value": 2.72,
+              "value": 2.67,
               "sites": 46,
               "population_covered": 11207567
             },
             {
               "date": "2026-06-06",
-              "value": 1.46,
-              "sites": 48,
-              "population_covered": 11511828
+              "value": 1.47,
+              "sites": 40,
+              "population_covered": 10227135
             },
             {
               "date": "2026-06-13",
-              "value": 2.36,
-              "sites": 49,
-              "population_covered": 11516828
+              "value": 2.26,
+              "sites": 41,
+              "population_covered": 10232135
             },
             {
               "date": "2026-06-20",
-              "value": 2.87,
-              "sites": 48,
-              "population_covered": 11511828
+              "value": 3.11,
+              "sites": 40,
+              "population_covered": 10227135
             },
             {
               "date": "2026-06-27",
-              "value": 3.62,
-              "sites": 47,
-              "population_covered": 11446028
+              "value": 3.76,
+              "sites": 39,
+              "population_covered": 10161335
             },
             {
               "date": "2026-07-04",
@@ -1351,7 +1350,7 @@
             },
             {
               "date": "2026-08-08",
-              "value": 3.9,
+              "value": 3.85,
               "sites": 32,
               "population_covered": 5545732
             },
@@ -1369,117 +1368,119 @@
             },
             {
               "date": "2026-08-29",
-              "value": 13.96,
+              "value": 14.1,
               "sites": 45,
               "population_covered": 11322090
             },
             {
               "date": "2026-09-05",
-              "value": 13.93,
+              "value": 13.67,
               "sites": 46,
               "population_covered": 11344315
             },
             {
               "date": "2026-09-12",
-              "value": 15.98,
+              "value": 16.12,
               "sites": 43,
               "population_covered": 8216563
             },
             {
               "date": "2026-09-19",
-              "value": 9.15,
+              "value": 8.54,
               "sites": 38,
               "population_covered": 6677090
             },
             {
               "date": "2026-09-26",
-              "value": 12.73,
+              "value": 12.31,
               "sites": 37,
               "population_covered": 6611290
             },
             {
               "date": "2026-10-03",
-              "value": 10.01,
+              "value": 9.63,
               "sites": 40,
               "population_covered": 6815451
             },
             {
               "date": "2026-10-10",
-              "value": 5.74,
-              "sites": 41,
-              "population_covered": 6881251
+              "value": 5.46,
+              "sites": 43,
+              "population_covered": 6934217
             },
             {
               "date": "2026-10-17",
-              "value": 7.27,
-              "sites": 42,
-              "population_covered": 6911251
+              "value": 6.85,
+              "sites": 44,
+              "population_covered": 6964217
             },
             {
               "date": "2026-10-24",
-              "value": 6.23,
-              "sites": 45,
-              "population_covered": 8296251
+              "value": 6.17,
+              "sites": 47,
+              "population_covered": 8349217
             },
             {
               "date": "2026-10-31",
-              "value": 6.99,
-              "sites": 45,
-              "population_covered": 7466251
+              "value": 6.93,
+              "sites": 47,
+              "population_covered": 7519217
             },
             {
               "date": "2026-11-07",
-              "value": 9.03,
-              "sites": 46,
-              "population_covered": 8353283
+              "value": 8.99,
+              "sites": 48,
+              "population_covered": 8406249
             },
             {
               "date": "2026-11-14",
-              "value": 7.73,
-              "sites": 46,
-              "population_covered": 8466251
+              "value": 7.67,
+              "sites": 48,
+              "population_covered": 8519217
             },
             {
               "date": "2026-11-21",
-              "value": 13.97,
-              "sites": 41,
-              "population_covered": 7371296
+              "value": 12.75,
+              "sites": 48,
+              "population_covered": 8519217
             },
             {
               "date": "2026-11-28",
-              "value": 14.49,
-              "sites": 21,
-              "population_covered": 4199161
+              "value": 12.35,
+              "sites": 28,
+              "population_covered": 5347082
             },
             {
               "date": "2026-12-05",
-              "value": 10.89,
-              "sites": 39,
-              "population_covered": 7288714
+              "value": 10.85,
+              "sites": 47,
+              "population_covered": 8453417
+            },
+            {
+              "date": "2026-12-12",
+              "value": 10.15,
+              "sites": 46,
+              "population_covered": 8434045
             }
           ],
           "reporting_complete": true,
-          "reporting_percent": 87,
-          "expected_sites": 45,
-          "expected_population_covered": 7881251,
-          "latest_available_date": "2026-12-05",
+          "reporting_percent": 96,
+          "expected_sites": 48,
+          "expected_population_covered": 8429833,
+          "latest_available_date": "2026-12-12",
           "reporting_delayed": false
         },
         "emergency": {
           "available": true,
           "latest": {
-            "date": "2026-12-05",
+            "date": "2026-12-12",
             "value": 0.7
           },
-          "percentile": 67.1,
+          "percentile": 66.7,
           "trend": "Rising",
-          "age_days": 9,
+          "age_days": 7,
           "stale": false,
           "history": [
-            {
-              "date": "2025-12-13",
-              "value": 0.3
-            },
             {
               "date": "2025-12-20",
               "value": 0.4
@@ -1662,7 +1663,7 @@
             },
             {
               "date": "2026-10-31",
-              "value": 0.5
+              "value": 0.6
             },
             {
               "date": "2026-11-07",
@@ -1683,19 +1684,23 @@
             {
               "date": "2026-12-05",
               "value": 0.7
+            },
+            {
+              "date": "2026-12-12",
+              "value": 0.7
             }
           ]
         },
         "hospital": {
           "available": true,
           "latest": {
-            "date": "2026-12-05",
-            "value": 1.68,
-            "reporting_percent": 72.86
+            "date": "2026-12-12",
+            "value": 1.62,
+            "reporting_percent": 72.68
           },
-          "percentile": 91.2,
+          "percentile": 87.1,
           "trend": "Rising",
-          "age_days": 9,
+          "age_days": 7,
           "stale": false,
           "history": [
             {
@@ -1867,6 +1872,11 @@
               "date": "2026-12-05",
               "value": 1.68,
               "reporting_percent": 72.86
+            },
+            {
+              "date": "2026-12-12",
+              "value": 1.62,
+              "reporting_percent": 72.68
             }
           ]
         },
@@ -1874,12 +1884,12 @@
           "available": true,
           "latest": {
             "date": "2026-11-14",
-            "value": 10.0,
+            "value": 11.0,
             "provisional": false
           },
-          "percentile": 2.1,
+          "percentile": 5.6,
           "trend": "Stable",
-          "age_days": 30,
+          "age_days": 35,
           "stale": false,
           "history": [
             {
@@ -2094,7 +2104,7 @@
             },
             {
               "date": "2026-09-12",
-              "value": 18.0,
+              "value": 19.0,
               "provisional": false
             },
             {
@@ -2139,7 +2149,7 @@
             },
             {
               "date": "2026-11-14",
-              "value": 10.0,
+              "value": 11.0,
               "provisional": false
             }
           ]
@@ -2147,1870 +2157,1875 @@
       },
       "geography": {
         "counties": {
-          "48009": {
-            "name": "Archer",
-            "emergency": 0.83,
-            "emergency_trend": "No Change",
-            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
-            "date": "2026-12-05"
-          },
-          "48015": {
-            "name": "Austin",
-            "emergency": 0.68,
-            "emergency_trend": "No Change",
-            "hsa": "Harris (Houston), TX - Fort Bend, TX",
-            "date": "2026-12-05"
-          },
-          "48019": {
-            "name": "Bandera",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48023": {
-            "name": "Baylor",
-            "emergency": 0.83,
-            "emergency_trend": "No Change",
-            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
-            "date": "2026-12-05"
-          },
-          "48029": {
-            "name": "Bexar",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48037": {
-            "name": "Bowie",
-            "emergency": 3.12,
-            "emergency_trend": "No Change",
-            "hsa": "Bowie (Texarkana), TX",
-            "date": "2026-12-05"
-          },
-          "48045": {
-            "name": "Briscoe",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48055": {
-            "name": "Caldwell",
-            "emergency": 0.42,
-            "emergency_trend": "No Change",
-            "hsa": "Hays (San Marcos), TX - Caldwell, TX",
-            "date": "2026-12-05"
-          },
-          "48063": {
-            "name": "Camp",
-            "emergency": 1.15,
-            "emergency_trend": "No Change",
-            "hsa": "Titus, TX - Morris, TX",
-            "date": "2026-12-05"
-          },
-          "48065": {
-            "name": "Carson",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48073": {
-            "name": "Cherokee",
-            "emergency": 1.26,
-            "emergency_trend": "No Change",
-            "hsa": "Anderson, TX - Cherokee, TX",
-            "date": "2026-12-05"
-          },
-          "48099": {
-            "name": "Coryell",
-            "emergency": 0.54,
-            "emergency_trend": "No Change",
-            "hsa": "Bell (Killeen), TX - Coryell, TX",
-            "date": "2026-12-05"
-          },
-          "48101": {
-            "name": "Cottle",
-            "emergency": 0.4,
-            "emergency_trend": "No Change",
-            "hsa": "Childress, TX - Hall, TX",
-            "date": "2026-12-05"
-          },
-          "48103": {
-            "name": "Crane",
-            "emergency": 0.39,
-            "emergency_trend": "No Change",
-            "hsa": "Ector (Odessa), TX - Reeves, TX",
-            "date": "2026-12-05"
-          },
-          "48105": {
-            "name": "Crockett",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48115": {
-            "name": "Dawson",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48119": {
-            "name": "Delta",
-            "emergency": 2.19,
-            "emergency_trend": "No Change",
-            "hsa": "Lamar, TX - Red River, TX",
-            "date": "2026-12-05"
-          },
-          "48121": {
-            "name": "Denton",
-            "emergency": 0.93,
-            "emergency_trend": "Increasing",
-            "hsa": "Denton (Denton), TX - Wise, TX",
-            "date": "2026-12-05"
-          },
-          "48127": {
-            "name": "Dimmit",
-            "emergency": 1.31,
-            "emergency_trend": "No Change",
-            "hsa": "Dimmit, TX",
-            "date": "2026-12-05"
-          },
-          "48129": {
-            "name": "Donley",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48139": {
-            "name": "Ellis",
-            "emergency": 0.8,
-            "emergency_trend": "Increasing",
-            "hsa": "Dallas (Dallas), TX - Collin, TX",
-            "date": "2026-12-05"
-          },
-          "48143": {
-            "name": "Erath",
-            "emergency": 1.69,
-            "emergency_trend": "No Change",
-            "hsa": "Erath, TX - Comanche, TX",
-            "date": "2026-12-05"
-          },
-          "48157": {
-            "name": "Fort Bend",
-            "emergency": 0.68,
-            "emergency_trend": "No Change",
-            "hsa": "Harris (Houston), TX - Fort Bend, TX",
-            "date": "2026-12-05"
-          },
-          "48163": {
-            "name": "Frio",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48175": {
-            "name": "Goliad",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
-            "date": "2026-12-05"
-          },
-          "48189": {
-            "name": "Hale",
-            "emergency": 0.32,
-            "emergency_trend": "No Change",
-            "hsa": "Hale, TX - Castro, TX",
-            "date": "2026-12-05"
-          },
-          "48201": {
-            "name": "Harris",
-            "emergency": 0.68,
-            "emergency_trend": "No Change",
-            "hsa": "Harris (Houston), TX - Fort Bend, TX",
-            "date": "2026-12-05"
-          },
-          "48205": {
-            "name": "Hartley",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48235": {
-            "name": "Irion",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48237": {
-            "name": "Jack",
-            "emergency": 0.18,
-            "emergency_trend": "Decreasing",
-            "hsa": "Palo Pinto, TX - Jack, TX",
-            "date": "2026-12-05"
-          },
-          "48243": {
-            "name": "Jeff Davis",
-            "emergency": 0.7,
-            "emergency_trend": "Limited Data",
-            "hsa": "Brewster, TX - Presidio, TX",
-            "date": "2026-12-05"
-          },
-          "48245": {
-            "name": "Jefferson",
-            "emergency": 0.51,
-            "emergency_trend": "No Change",
-            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
-            "date": "2026-12-05"
-          },
-          "48253": {
-            "name": "Jones",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Taylor (Abilene), TX - Jones, TX",
-            "date": "2026-12-05"
-          },
-          "48263": {
-            "name": "Kent",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Taylor (Abilene), TX - Jones, TX",
-            "date": "2026-12-05"
-          },
-          "48265": {
-            "name": "Kerr",
-            "emergency": 0.79,
-            "emergency_trend": "No Change",
-            "hsa": "Kerr, TX - Gillespie, TX",
-            "date": "2026-12-05"
-          },
-          "48269": {
-            "name": "King",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48283": {
-            "name": "La Salle",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48277": {
-            "name": "Lamar",
-            "emergency": 2.19,
-            "emergency_trend": "No Change",
-            "hsa": "Lamar, TX - Red River, TX",
-            "date": "2026-12-05"
-          },
-          "48293": {
-            "name": "Limestone",
-            "emergency": 0.59,
-            "emergency_trend": "No Change",
-            "hsa": "McLennan (Waco), TX - Hill, TX",
-            "date": "2026-12-05"
-          },
-          "48303": {
-            "name": "Lubbock",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48319": {
-            "name": "Mason",
-            "emergency": 0.79,
-            "emergency_trend": "No Change",
-            "hsa": "Kerr, TX - Gillespie, TX",
-            "date": "2026-12-05"
-          },
-          "48307": {
-            "name": "McCulloch",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48309": {
-            "name": "McLennan",
-            "emergency": 0.59,
-            "emergency_trend": "No Change",
-            "hsa": "McLennan (Waco), TX - Hill, TX",
-            "date": "2026-12-05"
-          },
-          "48327": {
-            "name": "Menard",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48341": {
-            "name": "Moore",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48349": {
-            "name": "Navarro",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Navarro, TX - Freestone, TX",
-            "date": "2026-12-05"
-          },
-          "48353": {
-            "name": "Nolan",
-            "emergency": 0.41,
-            "emergency_trend": "No Change",
-            "hsa": "Nolan, TX - Mitchell, TX",
-            "date": "2026-12-05"
-          },
-          "48357": {
-            "name": "Ochiltree",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48369": {
-            "name": "Parmer",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Deaf Smith, TX - Parmer, TX",
-            "date": "2026-12-05"
-          },
-          "48375": {
-            "name": "Potter",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48381": {
-            "name": "Randall",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48383": {
-            "name": "Reagan",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48405": {
-            "name": "San Augustine",
-            "emergency": 0.91,
-            "emergency_trend": "Increasing",
-            "hsa": "Nacogdoches, TX - Shelby, TX",
-            "date": "2026-12-05"
-          },
-          "48407": {
-            "name": "San Jacinto",
-            "emergency": 0.68,
-            "emergency_trend": "No Change",
-            "hsa": "Harris (Houston), TX - Fort Bend, TX",
-            "date": "2026-12-05"
-          },
-          "48409": {
-            "name": "San Patricio",
-            "emergency": 0.46,
-            "emergency_trend": "No Change",
-            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
-            "date": "2026-12-05"
-          },
-          "48419": {
-            "name": "Shelby",
-            "emergency": 0.91,
-            "emergency_trend": "Increasing",
-            "hsa": "Nacogdoches, TX - Shelby, TX",
-            "date": "2026-12-05"
-          },
-          "48423": {
-            "name": "Smith",
-            "emergency": 1.2,
-            "emergency_trend": "Increasing",
-            "hsa": "Smith (Tyler), TX - Henderson, TX",
-            "date": "2026-12-05"
-          },
-          "48433": {
-            "name": "Stonewall",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Taylor (Abilene), TX - Jones, TX",
-            "date": "2026-12-05"
-          },
-          "48435": {
-            "name": "Sutton",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48437": {
-            "name": "Swisher",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48443": {
-            "name": "Terrell",
-            "emergency": 0.44,
-            "emergency_trend": "No Change",
-            "hsa": "Midland (Midland), TX - Pecos, TX",
-            "date": "2026-12-05"
-          },
-          "48475": {
-            "name": "Ward",
-            "emergency": 0.39,
-            "emergency_trend": "No Change",
-            "hsa": "Ector (Odessa), TX - Reeves, TX",
-            "date": "2026-12-05"
-          },
-          "48485": {
-            "name": "Wichita",
-            "emergency": 0.83,
-            "emergency_trend": "No Change",
-            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
-            "date": "2026-12-05"
-          },
-          "48489": {
-            "name": "Willacy",
-            "emergency": 0.43,
-            "emergency_trend": "No Change",
-            "hsa": "Cameron (Brownsville), TX - Willacy, TX",
-            "date": "2026-12-05"
-          },
-          "48491": {
-            "name": "Williamson",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Travis (Austin), TX - Williamson, TX",
-            "date": "2026-12-05"
-          },
-          "48499": {
-            "name": "Wood",
-            "emergency": 1.2,
-            "emergency_trend": "Increasing",
-            "hsa": "Smith (Tyler), TX - Henderson, TX",
-            "date": "2026-12-05"
-          },
-          "48507": {
-            "name": "Zavala",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48000": {
-            "name": "All",
-            "emergency": 0.67,
-            "emergency_trend": "Increasing",
-            "hsa": "All",
-            "date": "2026-12-05"
-          },
           "48001": {
             "name": "Anderson",
-            "emergency": 1.26,
-            "emergency_trend": "No Change",
+            "emergency": 1.8,
+            "emergency_trend": "Increasing",
             "hsa": "Anderson, TX - Cherokee, TX",
-            "date": "2026-12-05"
-          },
-          "48025": {
-            "name": "Bee",
-            "emergency": 0.65,
-            "emergency_trend": "No Change",
-            "hsa": "Bee, TX - Karnes, TX",
-            "date": "2026-12-05"
-          },
-          "48041": {
-            "name": "Brazos",
-            "emergency": 0.55,
-            "emergency_trend": "No Change",
-            "hsa": "Brazos (Bryan), TX - Washington, TX",
-            "date": "2026-12-05"
-          },
-          "48053": {
-            "name": "Burnet",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Travis (Austin), TX - Williamson, TX",
-            "date": "2026-12-05"
-          },
-          "48057": {
-            "name": "Calhoun",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
-            "date": "2026-12-05"
-          },
-          "48059": {
-            "name": "Callahan",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Taylor (Abilene), TX - Jones, TX",
-            "date": "2026-12-05"
-          },
-          "48079": {
-            "name": "Cochran",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48081": {
-            "name": "Coke",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48097": {
-            "name": "Cooke",
-            "emergency": 0.93,
-            "emergency_trend": "Increasing",
-            "hsa": "Denton (Denton), TX - Wise, TX",
-            "date": "2026-12-05"
-          },
-          "48109": {
-            "name": "Culberson",
-            "emergency": 0.83,
-            "emergency_trend": "No Change",
-            "hsa": "El Paso (El Paso), TX - Hudspeth, TX",
-            "date": "2026-12-05"
-          },
-          "48111": {
-            "name": "Dallam",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48113": {
-            "name": "Dallas",
-            "emergency": 0.8,
-            "emergency_trend": "Increasing",
-            "hsa": "Dallas (Dallas), TX - Collin, TX",
-            "date": "2026-12-05"
-          },
-          "48117": {
-            "name": "Deaf Smith",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Deaf Smith, TX - Parmer, TX",
-            "date": "2026-12-05"
-          },
-          "48149": {
-            "name": "Fayette",
-            "emergency": 1.78,
-            "emergency_trend": "No Change",
-            "hsa": "Fayette, TX - Colorado, TX",
-            "date": "2026-12-05"
-          },
-          "48159": {
-            "name": "Franklin",
-            "emergency": 1.15,
-            "emergency_trend": "No Change",
-            "hsa": "Titus, TX - Morris, TX",
-            "date": "2026-12-05"
-          },
-          "48161": {
-            "name": "Freestone",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Navarro, TX - Freestone, TX",
-            "date": "2026-12-05"
-          },
-          "48169": {
-            "name": "Garza",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48171": {
-            "name": "Gillespie",
-            "emergency": 0.79,
-            "emergency_trend": "No Change",
-            "hsa": "Kerr, TX - Gillespie, TX",
-            "date": "2026-12-05"
-          },
-          "48173": {
-            "name": "Glasscock",
-            "emergency": 0.9,
-            "emergency_trend": "Limited Data",
-            "hsa": "Howard, TX - Glasscock, TX",
-            "date": "2026-12-05"
-          },
-          "48177": {
-            "name": "Gonzales",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48181": {
-            "name": "Grayson",
-            "emergency": 0.63,
-            "emergency_trend": "No Change",
-            "hsa": "Grayson (Sherman), TX - Fannin, TX",
-            "date": "2026-12-05"
-          },
-          "48187": {
-            "name": "Guadalupe",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48197": {
-            "name": "Hardeman",
-            "emergency": 0.72,
-            "emergency_trend": "No Change",
-            "hsa": "Wilbarger, TX - Hardeman, TX",
-            "date": "2026-12-05"
-          },
-          "48211": {
-            "name": "Hemphill",
-            "emergency": 0.39,
-            "emergency_trend": "No Change",
-            "hsa": "Gray, TX - Wheeler, TX",
-            "date": "2026-12-05"
-          },
-          "48213": {
-            "name": "Henderson",
-            "emergency": 1.2,
-            "emergency_trend": "Increasing",
-            "hsa": "Smith (Tyler), TX - Henderson, TX",
-            "date": "2026-12-05"
-          },
-          "48215": {
-            "name": "Hidalgo",
-            "emergency": 0.47,
-            "emergency_trend": "No Change",
-            "hsa": "Hidalgo (Mcallen), TX - Starr, TX",
-            "date": "2026-12-05"
-          },
-          "48217": {
-            "name": "Hill",
-            "emergency": 0.59,
-            "emergency_trend": "No Change",
-            "hsa": "McLennan (Waco), TX - Hill, TX",
-            "date": "2026-12-05"
-          },
-          "48219": {
-            "name": "Hockley",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48221": {
-            "name": "Hood",
-            "emergency": 0.84,
-            "emergency_trend": "Increasing",
-            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
-            "date": "2026-12-05"
-          },
-          "48247": {
-            "name": "Jim Hogg",
-            "emergency": 0.3,
-            "emergency_trend": "No Change",
-            "hsa": "Webb (Laredo), TX - Zapata, TX",
-            "date": "2026-12-05"
-          },
-          "48257": {
-            "name": "Kaufman",
-            "emergency": 0.8,
-            "emergency_trend": "Increasing",
-            "hsa": "Dallas (Dallas), TX - Collin, TX",
-            "date": "2026-12-05"
-          },
-          "48273": {
-            "name": "Kleberg",
-            "emergency": 0.46,
-            "emergency_trend": "No Change",
-            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
-            "date": "2026-12-05"
-          },
-          "48279": {
-            "name": "Lamb",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48287": {
-            "name": "Lee",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Travis (Austin), TX - Williamson, TX",
-            "date": "2026-12-05"
-          },
-          "48289": {
-            "name": "Leon",
-            "emergency": 0.85,
-            "emergency_trend": "No Change",
-            "hsa": "Leon, TX - Madison, TX",
-            "date": "2026-12-05"
-          },
-          "48297": {
-            "name": "Live Oak",
-            "emergency": 0.46,
-            "emergency_trend": "No Change",
-            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
-            "date": "2026-12-05"
-          },
-          "48299": {
-            "name": "Llano",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Travis (Austin), TX - Williamson, TX",
-            "date": "2026-12-05"
-          },
-          "48315": {
-            "name": "Marion",
-            "emergency": 2.37,
-            "emergency_trend": "Increasing",
-            "hsa": "Harrison (Marshall), TX - Cass, TX",
-            "date": "2026-12-05"
-          },
-          "48325": {
-            "name": "Medina",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48337": {
-            "name": "Montague",
-            "emergency": 0.83,
-            "emergency_trend": "No Change",
-            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
-            "date": "2026-12-05"
-          },
-          "48345": {
-            "name": "Motley",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48361": {
-            "name": "Orange",
-            "emergency": 0.51,
-            "emergency_trend": "No Change",
-            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
-            "date": "2026-12-05"
-          },
-          "48365": {
-            "name": "Panola",
-            "emergency": 0.9,
-            "emergency_trend": "No Change",
-            "hsa": "Gregg (Longview), TX - Rusk, TX",
-            "date": "2026-12-05"
-          },
-          "48373": {
-            "name": "Polk",
-            "emergency": 0.42,
-            "emergency_trend": "No Change",
-            "hsa": "Angelina, TX - Walker, TX",
-            "date": "2026-12-05"
-          },
-          "48379": {
-            "name": "Rains",
-            "emergency": 0.8,
-            "emergency_trend": "Increasing",
-            "hsa": "Dallas (Dallas), TX - Collin, TX",
-            "date": "2026-12-05"
-          },
-          "48391": {
-            "name": "Refugio",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
-            "date": "2026-12-05"
-          },
-          "48393": {
-            "name": "Roberts",
-            "emergency": 0.39,
-            "emergency_trend": "No Change",
-            "hsa": "Gray, TX - Wheeler, TX",
-            "date": "2026-12-05"
-          },
-          "48397": {
-            "name": "Rockwall",
-            "emergency": 0.8,
-            "emergency_trend": "Increasing",
-            "hsa": "Dallas (Dallas), TX - Collin, TX",
-            "date": "2026-12-05"
-          },
-          "48421": {
-            "name": "Sherman",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48429": {
-            "name": "Stephens",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Taylor (Abilene), TX - Jones, TX",
-            "date": "2026-12-05"
-          },
-          "48431": {
-            "name": "Sterling",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48455": {
-            "name": "Trinity",
-            "emergency": 0.42,
-            "emergency_trend": "No Change",
-            "hsa": "Angelina, TX - Walker, TX",
-            "date": "2026-12-05"
-          },
-          "48459": {
-            "name": "Upshur",
-            "emergency": 0.9,
-            "emergency_trend": "No Change",
-            "hsa": "Gregg (Longview), TX - Rusk, TX",
-            "date": "2026-12-05"
-          },
-          "48461": {
-            "name": "Upton",
-            "emergency": 0.44,
-            "emergency_trend": "No Change",
-            "hsa": "Midland (Midland), TX - Pecos, TX",
-            "date": "2026-12-05"
-          },
-          "48465": {
-            "name": "Val Verde",
-            "emergency": 0.28,
-            "emergency_trend": "No Change",
-            "hsa": "Maverick, TX - Val Verde, TX",
-            "date": "2026-12-05"
-          },
-          "48469": {
-            "name": "Victoria",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
-            "date": "2026-12-05"
-          },
-          "48473": {
-            "name": "Waller",
-            "emergency": 0.68,
-            "emergency_trend": "No Change",
-            "hsa": "Harris (Houston), TX - Fort Bend, TX",
-            "date": "2026-12-05"
-          },
-          "48477": {
-            "name": "Washington",
-            "emergency": 0.55,
-            "emergency_trend": "No Change",
-            "hsa": "Brazos (Bryan), TX - Washington, TX",
-            "date": "2026-12-05"
-          },
-          "48505": {
-            "name": "Zapata",
-            "emergency": 0.3,
-            "emergency_trend": "No Change",
-            "hsa": "Webb (Laredo), TX - Zapata, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "48005": {
             "name": "Angelina",
-            "emergency": 0.42,
+            "emergency": 0.7,
             "emergency_trend": "No Change",
             "hsa": "Angelina, TX - Walker, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48013": {
-            "name": "Atascosa",
-            "emergency": 0.7,
+          "48009": {
+            "name": "Archer",
+            "emergency": 1.45,
             "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48003": {
-            "name": "Andrews",
-            "emergency": 1.31,
-            "emergency_trend": "No Change",
-            "hsa": "Gaines, TX - Andrews, TX",
-            "date": "2026-12-05"
+            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
+            "date": "2026-12-12"
           },
           "48011": {
             "name": "Armstrong",
-            "emergency": 1.02,
+            "emergency": 1.16,
             "emergency_trend": "Increasing",
             "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48017": {
-            "name": "Bailey",
-            "emergency": 0.74,
+          "48015": {
+            "name": "Austin",
+            "emergency": 0.65,
             "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
+            "hsa": "Harris (Houston), TX - Fort Bend, TX",
+            "date": "2026-12-12"
           },
-          "48027": {
-            "name": "Bell",
-            "emergency": 0.54,
+          "48019": {
+            "name": "Bandera",
+            "emergency": 0.64,
             "emergency_trend": "No Change",
-            "hsa": "Bell (Killeen), TX - Coryell, TX",
-            "date": "2026-12-05"
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
           },
-          "48031": {
-            "name": "Blanco",
-            "emergency": 0.79,
-            "emergency_trend": "No Change",
-            "hsa": "Kerr, TX - Gillespie, TX",
-            "date": "2026-12-05"
-          },
-          "48039": {
-            "name": "Brazoria",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Brazoria (Lake Jackson), TX - Wharton, TX",
-            "date": "2026-12-05"
-          },
-          "48047": {
-            "name": "Brooks",
-            "emergency": 0.46,
-            "emergency_trend": "No Change",
-            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
-            "date": "2026-12-05"
-          },
-          "48067": {
-            "name": "Cass",
-            "emergency": 2.37,
+          "48021": {
+            "name": "Bastrop",
+            "emergency": 0.53,
             "emergency_trend": "Increasing",
-            "hsa": "Harrison (Marshall), TX - Cass, TX",
-            "date": "2026-12-05"
+            "hsa": "Travis (Austin), TX - Williamson, TX",
+            "date": "2026-12-12"
           },
-          "48075": {
-            "name": "Childress",
-            "emergency": 0.4,
-            "emergency_trend": "No Change",
-            "hsa": "Childress, TX - Hall, TX",
-            "date": "2026-12-05"
-          },
-          "48077": {
-            "name": "Clay",
-            "emergency": 0.83,
-            "emergency_trend": "No Change",
+          "48023": {
+            "name": "Baylor",
+            "emergency": 1.45,
+            "emergency_trend": "Increasing",
             "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48085": {
-            "name": "Collin",
-            "emergency": 0.8,
-            "emergency_trend": "Increasing",
-            "hsa": "Dallas (Dallas), TX - Collin, TX",
-            "date": "2026-12-05"
-          },
-          "48089": {
-            "name": "Colorado",
-            "emergency": 1.78,
+          "48037": {
+            "name": "Bowie",
+            "emergency": 2.33,
             "emergency_trend": "No Change",
-            "hsa": "Fayette, TX - Colorado, TX",
-            "date": "2026-12-05"
+            "hsa": "Bowie (Texarkana), TX",
+            "date": "2026-12-12"
+          },
+          "48043": {
+            "name": "Brewster",
+            "emergency": 0.54,
+            "emergency_trend": "Limited Data",
+            "hsa": "Brewster, TX - Presidio, TX",
+            "date": "2026-12-12"
+          },
+          "48061": {
+            "name": "Cameron",
+            "emergency": 0.53,
+            "emergency_trend": "No Change",
+            "hsa": "Cameron (Brownsville), TX - Willacy, TX",
+            "date": "2026-12-12"
+          },
+          "48069": {
+            "name": "Castro",
+            "emergency": 0.68,
+            "emergency_trend": "No Change",
+            "hsa": "Hale, TX - Castro, TX",
+            "date": "2026-12-12"
           },
           "48107": {
             "name": "Crosby",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48123": {
-            "name": "DeWitt",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
-            "date": "2026-12-05"
-          },
-          "48125": {
-            "name": "Dickens",
-            "emergency": 0.74,
-            "emergency_trend": "No Change",
-            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
-          },
-          "48135": {
-            "name": "Ector",
-            "emergency": 0.39,
-            "emergency_trend": "No Change",
-            "hsa": "Ector (Odessa), TX - Reeves, TX",
-            "date": "2026-12-05"
-          },
-          "48153": {
-            "name": "Floyd",
-            "emergency": 0.32,
-            "emergency_trend": "No Change",
-            "hsa": "Hale, TX - Castro, TX",
-            "date": "2026-12-05"
-          },
-          "48165": {
-            "name": "Gaines",
-            "emergency": 1.31,
-            "emergency_trend": "No Change",
-            "hsa": "Gaines, TX - Andrews, TX",
-            "date": "2026-12-05"
-          },
-          "48191": {
-            "name": "Hall",
-            "emergency": 0.4,
-            "emergency_trend": "No Change",
-            "hsa": "Childress, TX - Hall, TX",
-            "date": "2026-12-05"
-          },
-          "48193": {
-            "name": "Hamilton",
-            "emergency": 0.59,
-            "emergency_trend": "No Change",
-            "hsa": "McLennan (Waco), TX - Hill, TX",
-            "date": "2026-12-05"
-          },
-          "48195": {
-            "name": "Hansford",
-            "emergency": 1.02,
-            "emergency_trend": "Increasing",
-            "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
-          },
-          "48207": {
-            "name": "Haskell",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Taylor (Abilene), TX - Jones, TX",
-            "date": "2026-12-05"
-          },
-          "48209": {
-            "name": "Hays",
-            "emergency": 0.42,
-            "emergency_trend": "No Change",
-            "hsa": "Hays (San Marcos), TX - Caldwell, TX",
-            "date": "2026-12-05"
-          },
-          "48223": {
-            "name": "Hopkins",
-            "emergency": 0.8,
-            "emergency_trend": "Increasing",
-            "hsa": "Dallas (Dallas), TX - Collin, TX",
-            "date": "2026-12-05"
-          },
-          "48227": {
-            "name": "Howard",
-            "emergency": 0.9,
-            "emergency_trend": "Limited Data",
-            "hsa": "Howard, TX - Glasscock, TX",
-            "date": "2026-12-05"
-          },
-          "48239": {
-            "name": "Jackson",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
-            "date": "2026-12-05"
-          },
-          "48255": {
-            "name": "Karnes",
-            "emergency": 0.65,
-            "emergency_trend": "No Change",
-            "hsa": "Bee, TX - Karnes, TX",
-            "date": "2026-12-05"
-          },
-          "48259": {
-            "name": "Kendall",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48267": {
-            "name": "Kimble",
             "emergency": 0.79,
             "emergency_trend": "No Change",
-            "hsa": "Kerr, TX - Gillespie, TX",
-            "date": "2026-12-05"
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
           },
-          "48285": {
-            "name": "Lavaca",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
-            "date": "2026-12-05"
-          },
-          "48301": {
-            "name": "Loving",
-            "emergency": 0.83,
+          "48109": {
+            "name": "Culberson",
+            "emergency": 0.76,
             "emergency_trend": "No Change",
             "hsa": "El Paso (El Paso), TX - Hudspeth, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48313": {
-            "name": "Madison",
-            "emergency": 0.85,
+          "48111": {
+            "name": "Dallam",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48141": {
+            "name": "El Paso",
+            "emergency": 0.76,
             "emergency_trend": "No Change",
-            "hsa": "Leon, TX - Madison, TX",
-            "date": "2026-12-05"
+            "hsa": "El Paso (El Paso), TX - Hudspeth, TX",
+            "date": "2026-12-12"
           },
-          "48321": {
-            "name": "Matagorda",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Brazoria (Lake Jackson), TX - Wharton, TX",
-            "date": "2026-12-05"
-          },
-          "48331": {
-            "name": "Milam",
-            "emergency": 0.54,
-            "emergency_trend": "No Change",
-            "hsa": "Bell (Killeen), TX - Coryell, TX",
-            "date": "2026-12-05"
-          },
-          "48335": {
-            "name": "Mitchell",
+          "48155": {
+            "name": "Foard",
             "emergency": 0.41,
             "emergency_trend": "No Change",
-            "hsa": "Nolan, TX - Mitchell, TX",
-            "date": "2026-12-05"
+            "hsa": "Wilbarger, TX - Hardeman, TX",
+            "date": "2026-12-12"
           },
-          "48339": {
-            "name": "Montgomery",
-            "emergency": 0.68,
+          "48163": {
+            "name": "Frio",
+            "emergency": 0.64,
             "emergency_trend": "No Change",
-            "hsa": "Harris (Houston), TX - Fort Bend, TX",
-            "date": "2026-12-05"
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
           },
-          "48363": {
-            "name": "Palo Pinto",
-            "emergency": 0.18,
-            "emergency_trend": "Decreasing",
-            "hsa": "Palo Pinto, TX - Jack, TX",
-            "date": "2026-12-05"
-          },
-          "48367": {
-            "name": "Parker",
-            "emergency": 0.84,
-            "emergency_trend": "Increasing",
-            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
-            "date": "2026-12-05"
-          },
-          "48377": {
-            "name": "Presidio",
-            "emergency": 0.7,
-            "emergency_trend": "Limited Data",
-            "hsa": "Brewster, TX - Presidio, TX",
-            "date": "2026-12-05"
-          },
-          "48385": {
-            "name": "Real",
-            "emergency": 0.79,
+          "48177": {
+            "name": "Gonzales",
+            "emergency": 0.64,
             "emergency_trend": "No Change",
-            "hsa": "Kerr, TX - Gillespie, TX",
-            "date": "2026-12-05"
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
           },
-          "48387": {
-            "name": "Red River",
-            "emergency": 2.19,
+          "48187": {
+            "name": "Guadalupe",
+            "emergency": 0.64,
             "emergency_trend": "No Change",
-            "hsa": "Lamar, TX - Red River, TX",
-            "date": "2026-12-05"
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
           },
-          "48399": {
-            "name": "Runnels",
-            "emergency": 0.71,
+          "48217": {
+            "name": "Hill",
+            "emergency": 0.62,
             "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48401": {
-            "name": "Rusk",
-            "emergency": 0.9,
-            "emergency_trend": "No Change",
-            "hsa": "Gregg (Longview), TX - Rusk, TX",
-            "date": "2026-12-05"
-          },
-          "48417": {
-            "name": "Shackelford",
-            "emergency": 0.52,
-            "emergency_trend": "No Change",
-            "hsa": "Taylor (Abilene), TX - Jones, TX",
-            "date": "2026-12-05"
-          },
-          "48425": {
-            "name": "Somervell",
-            "emergency": 0.84,
-            "emergency_trend": "Increasing",
-            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
-            "date": "2026-12-05"
-          },
-          "48427": {
-            "name": "Starr",
-            "emergency": 0.47,
-            "emergency_trend": "No Change",
-            "hsa": "Hidalgo (Mcallen), TX - Starr, TX",
-            "date": "2026-12-05"
-          },
-          "48439": {
-            "name": "Tarrant",
-            "emergency": 0.84,
-            "emergency_trend": "Increasing",
-            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
-            "date": "2026-12-05"
-          },
-          "48449": {
-            "name": "Titus",
-            "emergency": 1.15,
-            "emergency_trend": "No Change",
-            "hsa": "Titus, TX - Morris, TX",
-            "date": "2026-12-05"
-          },
-          "48451": {
-            "name": "Tom Green",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48453": {
-            "name": "Travis",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Travis (Austin), TX - Williamson, TX",
-            "date": "2026-12-05"
-          },
-          "48457": {
-            "name": "Tyler",
-            "emergency": 0.51,
-            "emergency_trend": "No Change",
-            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
-            "date": "2026-12-05"
-          },
-          "48463": {
-            "name": "Uvalde",
-            "emergency": 0.35,
-            "emergency_trend": "No Change",
-            "hsa": "Uvalde, TX",
-            "date": "2026-12-05"
-          },
-          "48471": {
-            "name": "Walker",
-            "emergency": 0.42,
-            "emergency_trend": "No Change",
-            "hsa": "Angelina, TX - Walker, TX",
-            "date": "2026-12-05"
-          },
-          "48479": {
-            "name": "Webb",
-            "emergency": 0.3,
-            "emergency_trend": "No Change",
-            "hsa": "Webb (Laredo), TX - Zapata, TX",
-            "date": "2026-12-05"
-          },
-          "48481": {
-            "name": "Wharton",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Brazoria (Lake Jackson), TX - Wharton, TX",
-            "date": "2026-12-05"
-          },
-          "48179": {
-            "name": "Gray",
-            "emergency": 0.39,
-            "emergency_trend": "No Change",
-            "hsa": "Gray, TX - Wheeler, TX",
-            "date": "2026-12-05"
-          },
-          "48183": {
-            "name": "Gregg",
-            "emergency": 0.9,
-            "emergency_trend": "No Change",
-            "hsa": "Gregg (Longview), TX - Rusk, TX",
-            "date": "2026-12-05"
-          },
-          "48185": {
-            "name": "Grimes",
-            "emergency": 0.55,
-            "emergency_trend": "No Change",
-            "hsa": "Brazos (Bryan), TX - Washington, TX",
-            "date": "2026-12-05"
-          },
-          "48199": {
-            "name": "Hardin",
-            "emergency": 0.51,
-            "emergency_trend": "No Change",
-            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
-            "date": "2026-12-05"
-          },
-          "48203": {
-            "name": "Harrison",
-            "emergency": 2.37,
-            "emergency_trend": "Increasing",
-            "hsa": "Harrison (Marshall), TX - Cass, TX",
-            "date": "2026-12-05"
+            "hsa": "McLennan (Waco), TX - Hill, TX",
+            "date": "2026-12-12"
           },
           "48225": {
             "name": "Houston",
-            "emergency": 1.26,
-            "emergency_trend": "No Change",
-            "hsa": "Anderson, TX - Cherokee, TX",
-            "date": "2026-12-05"
-          },
-          "48229": {
-            "name": "Hudspeth",
-            "emergency": 0.83,
-            "emergency_trend": "No Change",
-            "hsa": "El Paso (El Paso), TX - Hudspeth, TX",
-            "date": "2026-12-05"
-          },
-          "48231": {
-            "name": "Hunt",
-            "emergency": 0.8,
+            "emergency": 1.8,
             "emergency_trend": "Increasing",
-            "hsa": "Dallas (Dallas), TX - Collin, TX",
-            "date": "2026-12-05"
+            "hsa": "Anderson, TX - Cherokee, TX",
+            "date": "2026-12-12"
+          },
+          "48227": {
+            "name": "Howard",
+            "emergency": 0.93,
+            "emergency_trend": "Limited Data",
+            "hsa": "Howard, TX - Glasscock, TX",
+            "date": "2026-12-12"
           },
           "48233": {
             "name": "Hutchinson",
-            "emergency": 1.02,
+            "emergency": 1.16,
             "emergency_trend": "Increasing",
             "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48241": {
-            "name": "Jasper",
-            "emergency": 0.51,
+          "48255": {
+            "name": "Karnes",
+            "emergency": 0.58,
             "emergency_trend": "No Change",
-            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
-            "date": "2026-12-05"
-          },
-          "48249": {
-            "name": "Jim Wells",
-            "emergency": 0.46,
-            "emergency_trend": "No Change",
-            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
-            "date": "2026-12-05"
-          },
-          "48251": {
-            "name": "Johnson",
-            "emergency": 0.84,
-            "emergency_trend": "Increasing",
-            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
-            "date": "2026-12-05"
+            "hsa": "Bee, TX - Karnes, TX",
+            "date": "2026-12-12"
           },
           "48261": {
             "name": "Kenedy",
-            "emergency": 0.46,
+            "emergency": 0.57,
             "emergency_trend": "No Change",
             "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48271": {
-            "name": "Kinney",
-            "emergency": 0.28,
+          "48263": {
+            "name": "Kent",
+            "emergency": 0.39,
             "emergency_trend": "No Change",
-            "hsa": "Maverick, TX - Val Verde, TX",
-            "date": "2026-12-05"
+            "hsa": "Taylor (Abilene), TX - Jones, TX",
+            "date": "2026-12-12"
           },
-          "48275": {
-            "name": "Knox",
-            "emergency": 0.83,
+          "48269": {
+            "name": "King",
+            "emergency": 0.79,
             "emergency_trend": "No Change",
-            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
-            "date": "2026-12-05"
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
           },
-          "48281": {
-            "name": "Lampasas",
-            "emergency": 0.54,
+          "48283": {
+            "name": "La Salle",
+            "emergency": 0.64,
             "emergency_trend": "No Change",
-            "hsa": "Bell (Killeen), TX - Coryell, TX",
-            "date": "2026-12-05"
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
+          },
+          "48277": {
+            "name": "Lamar",
+            "emergency": 2.46,
+            "emergency_trend": "No Change",
+            "hsa": "Lamar, TX - Red River, TX",
+            "date": "2026-12-12"
+          },
+          "48279": {
+            "name": "Lamb",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
+          },
+          "48285": {
+            "name": "Lavaca",
+            "emergency": 0.56,
+            "emergency_trend": "No Change",
+            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
+            "date": "2026-12-12"
           },
           "48291": {
             "name": "Liberty",
-            "emergency": 0.68,
+            "emergency": 0.65,
             "emergency_trend": "No Change",
             "hsa": "Harris (Houston), TX - Fort Bend, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48305": {
-            "name": "Lynn",
-            "emergency": 0.74,
+          "48303": {
+            "name": "Lubbock",
+            "emergency": 0.79,
             "emergency_trend": "No Change",
             "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "48317": {
             "name": "Martin",
             "emergency": 0.44,
             "emergency_trend": "No Change",
             "hsa": "Midland (Midland), TX - Pecos, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48323": {
-            "name": "Maverick",
-            "emergency": 0.28,
+          "48339": {
+            "name": "Montgomery",
+            "emergency": 0.65,
             "emergency_trend": "No Change",
-            "hsa": "Maverick, TX - Val Verde, TX",
-            "date": "2026-12-05"
+            "hsa": "Harris (Houston), TX - Fort Bend, TX",
+            "date": "2026-12-12"
           },
-          "48311": {
-            "name": "McMullen",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48329": {
-            "name": "Midland",
-            "emergency": 0.44,
+          "48349": {
+            "name": "Navarro",
+            "emergency": 0.42,
             "emergency_trend": "No Change",
-            "hsa": "Midland (Midland), TX - Pecos, TX",
-            "date": "2026-12-05"
-          },
-          "48343": {
-            "name": "Morris",
-            "emergency": 1.15,
-            "emergency_trend": "No Change",
-            "hsa": "Titus, TX - Morris, TX",
-            "date": "2026-12-05"
-          },
-          "48347": {
-            "name": "Nacogdoches",
-            "emergency": 0.91,
-            "emergency_trend": "Increasing",
-            "hsa": "Nacogdoches, TX - Shelby, TX",
-            "date": "2026-12-05"
-          },
-          "48351": {
-            "name": "Newton",
-            "emergency": 0.51,
-            "emergency_trend": "No Change",
-            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
-            "date": "2026-12-05"
+            "hsa": "Navarro, TX - Freestone, TX",
+            "date": "2026-12-12"
           },
           "48355": {
             "name": "Nueces",
-            "emergency": 0.46,
+            "emergency": 0.57,
             "emergency_trend": "No Change",
             "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
+          },
+          "48357": {
+            "name": "Ochiltree",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48365": {
+            "name": "Panola",
+            "emergency": 1.04,
+            "emergency_trend": "No Change",
+            "hsa": "Gregg (Longview), TX - Rusk, TX",
+            "date": "2026-12-12"
+          },
+          "48367": {
+            "name": "Parker",
+            "emergency": 0.95,
+            "emergency_trend": "Increasing",
+            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
+            "date": "2026-12-12"
+          },
+          "48379": {
+            "name": "Rains",
+            "emergency": 0.78,
+            "emergency_trend": "No Change",
+            "hsa": "Dallas (Dallas), TX - Collin, TX",
+            "date": "2026-12-12"
+          },
+          "48387": {
+            "name": "Red River",
+            "emergency": 2.46,
+            "emergency_trend": "No Change",
+            "hsa": "Lamar, TX - Red River, TX",
+            "date": "2026-12-12"
+          },
+          "48397": {
+            "name": "Rockwall",
+            "emergency": 0.78,
+            "emergency_trend": "No Change",
+            "hsa": "Dallas (Dallas), TX - Collin, TX",
+            "date": "2026-12-12"
+          },
+          "48419": {
+            "name": "Shelby",
+            "emergency": 1.42,
+            "emergency_trend": "Increasing",
+            "hsa": "Nacogdoches, TX - Shelby, TX",
+            "date": "2026-12-12"
+          },
+          "48443": {
+            "name": "Terrell",
+            "emergency": 0.44,
+            "emergency_trend": "No Change",
+            "hsa": "Midland (Midland), TX - Pecos, TX",
+            "date": "2026-12-12"
+          },
+          "48455": {
+            "name": "Trinity",
+            "emergency": 0.7,
+            "emergency_trend": "No Change",
+            "hsa": "Angelina, TX - Walker, TX",
+            "date": "2026-12-12"
+          },
+          "48467": {
+            "name": "Van Zandt",
+            "emergency": 1.23,
+            "emergency_trend": "Increasing",
+            "hsa": "Smith (Tyler), TX - Henderson, TX",
+            "date": "2026-12-12"
+          },
+          "48473": {
+            "name": "Waller",
+            "emergency": 0.65,
+            "emergency_trend": "No Change",
+            "hsa": "Harris (Houston), TX - Fort Bend, TX",
+            "date": "2026-12-12"
+          },
+          "48481": {
+            "name": "Wharton",
+            "emergency": 0.51,
+            "emergency_trend": "Decreasing",
+            "hsa": "Brazoria (Lake Jackson), TX - Wharton, TX",
+            "date": "2026-12-12"
+          },
+          "48483": {
+            "name": "Wheeler",
+            "emergency": 0.46,
+            "emergency_trend": "No Change",
+            "hsa": "Gray, TX - Wheeler, TX",
+            "date": "2026-12-12"
+          },
+          "48491": {
+            "name": "Williamson",
+            "emergency": 0.53,
+            "emergency_trend": "Increasing",
+            "hsa": "Travis (Austin), TX - Williamson, TX",
+            "date": "2026-12-12"
+          },
+          "48495": {
+            "name": "Winkler",
+            "emergency": 0.34,
+            "emergency_trend": "No Change",
+            "hsa": "Ector (Odessa), TX - Reeves, TX",
+            "date": "2026-12-12"
+          },
+          "48499": {
+            "name": "Wood",
+            "emergency": 1.23,
+            "emergency_trend": "Increasing",
+            "hsa": "Smith (Tyler), TX - Henderson, TX",
+            "date": "2026-12-12"
+          },
+          "48503": {
+            "name": "Young",
+            "emergency": 1.45,
+            "emergency_trend": "Increasing",
+            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
+            "date": "2026-12-12"
+          },
+          "48381": {
+            "name": "Randall",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48385": {
+            "name": "Real",
+            "emergency": 0.92,
+            "emergency_trend": "No Change",
+            "hsa": "Kerr, TX - Gillespie, TX",
+            "date": "2026-12-12"
+          },
+          "48393": {
+            "name": "Roberts",
+            "emergency": 0.46,
+            "emergency_trend": "No Change",
+            "hsa": "Gray, TX - Wheeler, TX",
+            "date": "2026-12-12"
+          },
+          "48399": {
+            "name": "Runnels",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48401": {
+            "name": "Rusk",
+            "emergency": 1.04,
+            "emergency_trend": "No Change",
+            "hsa": "Gregg (Longview), TX - Rusk, TX",
+            "date": "2026-12-12"
+          },
+          "48405": {
+            "name": "San Augustine",
+            "emergency": 1.42,
+            "emergency_trend": "Increasing",
+            "hsa": "Nacogdoches, TX - Shelby, TX",
+            "date": "2026-12-12"
+          },
+          "48407": {
+            "name": "San Jacinto",
+            "emergency": 0.65,
+            "emergency_trend": "No Change",
+            "hsa": "Harris (Houston), TX - Fort Bend, TX",
+            "date": "2026-12-12"
+          },
+          "48409": {
+            "name": "San Patricio",
+            "emergency": 0.57,
+            "emergency_trend": "No Change",
+            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
+            "date": "2026-12-12"
+          },
+          "48423": {
+            "name": "Smith",
+            "emergency": 1.23,
+            "emergency_trend": "Increasing",
+            "hsa": "Smith (Tyler), TX - Henderson, TX",
+            "date": "2026-12-12"
+          },
+          "48427": {
+            "name": "Starr",
+            "emergency": 0.48,
+            "emergency_trend": "No Change",
+            "hsa": "Hidalgo (Mcallen), TX - Starr, TX",
+            "date": "2026-12-12"
+          },
+          "48429": {
+            "name": "Stephens",
+            "emergency": 0.39,
+            "emergency_trend": "No Change",
+            "hsa": "Taylor (Abilene), TX - Jones, TX",
+            "date": "2026-12-12"
+          },
+          "48431": {
+            "name": "Sterling",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48437": {
+            "name": "Swisher",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48453": {
+            "name": "Travis",
+            "emergency": 0.53,
+            "emergency_trend": "Increasing",
+            "hsa": "Travis (Austin), TX - Williamson, TX",
+            "date": "2026-12-12"
+          },
+          "48457": {
+            "name": "Tyler",
+            "emergency": 0.6,
+            "emergency_trend": "No Change",
+            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
+            "date": "2026-12-12"
+          },
+          "48461": {
+            "name": "Upton",
+            "emergency": 0.44,
+            "emergency_trend": "No Change",
+            "hsa": "Midland (Midland), TX - Pecos, TX",
+            "date": "2026-12-12"
+          },
+          "48465": {
+            "name": "Val Verde",
+            "emergency": 0.19,
+            "emergency_trend": "No Change",
+            "hsa": "Maverick, TX - Val Verde, TX",
+            "date": "2026-12-12"
+          },
+          "48471": {
+            "name": "Walker",
+            "emergency": 0.7,
+            "emergency_trend": "No Change",
+            "hsa": "Angelina, TX - Walker, TX",
+            "date": "2026-12-12"
+          },
+          "48475": {
+            "name": "Ward",
+            "emergency": 0.34,
+            "emergency_trend": "No Change",
+            "hsa": "Ector (Odessa), TX - Reeves, TX",
+            "date": "2026-12-12"
+          },
+          "48505": {
+            "name": "Zapata",
+            "emergency": 0.53,
+            "emergency_trend": "No Change",
+            "hsa": "Webb (Laredo), TX - Zapata, TX",
+            "date": "2026-12-12"
+          },
+          "48507": {
+            "name": "Zavala",
+            "emergency": 0.64,
+            "emergency_trend": "No Change",
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
+          },
+          "48007": {
+            "name": "Aransas",
+            "emergency": 0.57,
+            "emergency_trend": "No Change",
+            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
+            "date": "2026-12-12"
+          },
+          "48025": {
+            "name": "Bee",
+            "emergency": 0.58,
+            "emergency_trend": "No Change",
+            "hsa": "Bee, TX - Karnes, TX",
+            "date": "2026-12-12"
+          },
+          "48041": {
+            "name": "Brazos",
+            "emergency": 0.62,
+            "emergency_trend": "No Change",
+            "hsa": "Brazos (Bryan), TX - Washington, TX",
+            "date": "2026-12-12"
+          },
+          "48053": {
+            "name": "Burnet",
+            "emergency": 0.53,
+            "emergency_trend": "Increasing",
+            "hsa": "Travis (Austin), TX - Williamson, TX",
+            "date": "2026-12-12"
+          },
+          "48057": {
+            "name": "Calhoun",
+            "emergency": 0.56,
+            "emergency_trend": "No Change",
+            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
+            "date": "2026-12-12"
+          },
+          "48063": {
+            "name": "Camp",
+            "emergency": 1.08,
+            "emergency_trend": "No Change",
+            "hsa": "Titus, TX - Morris, TX",
+            "date": "2026-12-12"
+          },
+          "48077": {
+            "name": "Clay",
+            "emergency": 1.45,
+            "emergency_trend": "Increasing",
+            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
+            "date": "2026-12-12"
+          },
+          "48091": {
+            "name": "Comal",
+            "emergency": 1.13,
+            "emergency_trend": "No Change",
+            "hsa": "Comal, TX",
+            "date": "2026-12-12"
+          },
+          "48099": {
+            "name": "Coryell",
+            "emergency": 0.52,
+            "emergency_trend": "No Change",
+            "hsa": "Bell (Killeen), TX - Coryell, TX",
+            "date": "2026-12-12"
+          },
+          "48101": {
+            "name": "Cottle",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Childress, TX - Hall, TX",
+            "date": "2026-12-12"
+          },
+          "48115": {
+            "name": "Dawson",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
+          },
+          "48119": {
+            "name": "Delta",
+            "emergency": 2.46,
+            "emergency_trend": "No Change",
+            "hsa": "Lamar, TX - Red River, TX",
+            "date": "2026-12-12"
+          },
+          "48127": {
+            "name": "Dimmit",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Dimmit, TX",
+            "date": "2026-12-12"
+          },
+          "48133": {
+            "name": "Eastland",
+            "emergency": 0.39,
+            "emergency_trend": "No Change",
+            "hsa": "Taylor (Abilene), TX - Jones, TX",
+            "date": "2026-12-12"
+          },
+          "48137": {
+            "name": "Edwards",
+            "emergency": 0.92,
+            "emergency_trend": "No Change",
+            "hsa": "Kerr, TX - Gillespie, TX",
+            "date": "2026-12-12"
+          },
+          "48143": {
+            "name": "Erath",
+            "emergency": 1.78,
+            "emergency_trend": "No Change",
+            "hsa": "Erath, TX - Comanche, TX",
+            "date": "2026-12-12"
+          },
+          "48149": {
+            "name": "Fayette",
+            "emergency": 1.17,
+            "emergency_trend": "No Change",
+            "hsa": "Fayette, TX - Colorado, TX",
+            "date": "2026-12-12"
+          },
+          "48167": {
+            "name": "Galveston",
+            "emergency": 0.56,
+            "emergency_trend": "No Change",
+            "hsa": "Galveston, TX",
+            "date": "2026-12-12"
+          },
+          "48169": {
+            "name": "Garza",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
+          },
+          "48173": {
+            "name": "Glasscock",
+            "emergency": 0.93,
+            "emergency_trend": "Limited Data",
+            "hsa": "Howard, TX - Glasscock, TX",
+            "date": "2026-12-12"
+          },
+          "48175": {
+            "name": "Goliad",
+            "emergency": 0.56,
+            "emergency_trend": "No Change",
+            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
+            "date": "2026-12-12"
+          },
+          "48183": {
+            "name": "Gregg",
+            "emergency": 1.04,
+            "emergency_trend": "No Change",
+            "hsa": "Gregg (Longview), TX - Rusk, TX",
+            "date": "2026-12-12"
+          },
+          "48205": {
+            "name": "Hartley",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48207": {
+            "name": "Haskell",
+            "emergency": 0.39,
+            "emergency_trend": "No Change",
+            "hsa": "Taylor (Abilene), TX - Jones, TX",
+            "date": "2026-12-12"
+          },
+          "48209": {
+            "name": "Hays",
+            "emergency": 0.43,
+            "emergency_trend": "No Change",
+            "hsa": "Hays (San Marcos), TX - Caldwell, TX",
+            "date": "2026-12-12"
+          },
+          "48215": {
+            "name": "Hidalgo",
+            "emergency": 0.48,
+            "emergency_trend": "No Change",
+            "hsa": "Hidalgo (Mcallen), TX - Starr, TX",
+            "date": "2026-12-12"
+          },
+          "48219": {
+            "name": "Hockley",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
+          },
+          "48223": {
+            "name": "Hopkins",
+            "emergency": 0.78,
+            "emergency_trend": "No Change",
+            "hsa": "Dallas (Dallas), TX - Collin, TX",
+            "date": "2026-12-12"
+          },
+          "48229": {
+            "name": "Hudspeth",
+            "emergency": 0.76,
+            "emergency_trend": "No Change",
+            "hsa": "El Paso (El Paso), TX - Hudspeth, TX",
+            "date": "2026-12-12"
+          },
+          "48235": {
+            "name": "Irion",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48237": {
+            "name": "Jack",
+            "emergency": 0.18,
+            "emergency_trend": "Decreasing",
+            "hsa": "Palo Pinto, TX - Jack, TX",
+            "date": "2026-12-12"
+          },
+          "48243": {
+            "name": "Jeff Davis",
+            "emergency": 0.54,
+            "emergency_trend": "Limited Data",
+            "hsa": "Brewster, TX - Presidio, TX",
+            "date": "2026-12-12"
+          },
+          "48249": {
+            "name": "Jim Wells",
+            "emergency": 0.57,
+            "emergency_trend": "No Change",
+            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
+            "date": "2026-12-12"
+          },
+          "48257": {
+            "name": "Kaufman",
+            "emergency": 0.78,
+            "emergency_trend": "No Change",
+            "hsa": "Dallas (Dallas), TX - Collin, TX",
+            "date": "2026-12-12"
+          },
+          "48267": {
+            "name": "Kimble",
+            "emergency": 0.92,
+            "emergency_trend": "No Change",
+            "hsa": "Kerr, TX - Gillespie, TX",
+            "date": "2026-12-12"
+          },
+          "48281": {
+            "name": "Lampasas",
+            "emergency": 0.52,
+            "emergency_trend": "No Change",
+            "hsa": "Bell (Killeen), TX - Coryell, TX",
+            "date": "2026-12-12"
+          },
+          "48287": {
+            "name": "Lee",
+            "emergency": 0.53,
+            "emergency_trend": "Increasing",
+            "hsa": "Travis (Austin), TX - Williamson, TX",
+            "date": "2026-12-12"
+          },
+          "48313": {
+            "name": "Madison",
+            "emergency": 0.84,
+            "emergency_trend": "No Change",
+            "hsa": "Leon, TX - Madison, TX",
+            "date": "2026-12-12"
+          },
+          "48309": {
+            "name": "McLennan",
+            "emergency": 0.62,
+            "emergency_trend": "No Change",
+            "hsa": "McLennan (Waco), TX - Hill, TX",
+            "date": "2026-12-12"
+          },
+          "48311": {
+            "name": "McMullen",
+            "emergency": 0.64,
+            "emergency_trend": "No Change",
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
+          },
+          "48331": {
+            "name": "Milam",
+            "emergency": 0.52,
+            "emergency_trend": "No Change",
+            "hsa": "Bell (Killeen), TX - Coryell, TX",
+            "date": "2026-12-12"
+          },
+          "48337": {
+            "name": "Montague",
+            "emergency": 1.45,
+            "emergency_trend": "Increasing",
+            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
+            "date": "2026-12-12"
+          },
+          "48345": {
+            "name": "Motley",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
+          },
+          "48347": {
+            "name": "Nacogdoches",
+            "emergency": 1.42,
+            "emergency_trend": "Increasing",
+            "hsa": "Nacogdoches, TX - Shelby, TX",
+            "date": "2026-12-12"
           },
           "48359": {
             "name": "Oldham",
-            "emergency": 1.02,
+            "emergency": 1.16,
             "emergency_trend": "Increasing",
             "hsa": "Potter (Amarillo), TX - Randall, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
+          },
+          "48363": {
+            "name": "Palo Pinto",
+            "emergency": 0.18,
+            "emergency_trend": "Decreasing",
+            "hsa": "Palo Pinto, TX - Jack, TX",
+            "date": "2026-12-12"
+          },
+          "48369": {
+            "name": "Parmer",
+            "emergency": 0.8,
+            "emergency_trend": "No Change",
+            "hsa": "Deaf Smith, TX - Parmer, TX",
+            "date": "2026-12-12"
+          },
+          "48373": {
+            "name": "Polk",
+            "emergency": 0.7,
+            "emergency_trend": "No Change",
+            "hsa": "Angelina, TX - Walker, TX",
+            "date": "2026-12-12"
+          },
+          "48375": {
+            "name": "Potter",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48343": {
+            "name": "Morris",
+            "emergency": 1.08,
+            "emergency_trend": "No Change",
+            "hsa": "Titus, TX - Morris, TX",
+            "date": "2026-12-12"
+          },
+          "48353": {
+            "name": "Nolan",
+            "emergency": 0.34,
+            "emergency_trend": "No Change",
+            "hsa": "Nolan, TX - Mitchell, TX",
+            "date": "2026-12-12"
+          },
+          "48361": {
+            "name": "Orange",
+            "emergency": 0.6,
+            "emergency_trend": "No Change",
+            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
+            "date": "2026-12-12"
           },
           "48371": {
             "name": "Pecos",
             "emergency": 0.44,
             "emergency_trend": "No Change",
             "hsa": "Midland (Midland), TX - Pecos, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
+          },
+          "48377": {
+            "name": "Presidio",
+            "emergency": 0.54,
+            "emergency_trend": "Limited Data",
+            "hsa": "Brewster, TX - Presidio, TX",
+            "date": "2026-12-12"
+          },
+          "48383": {
+            "name": "Reagan",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
           },
           "48389": {
             "name": "Reeves",
-            "emergency": 0.39,
+            "emergency": 0.34,
             "emergency_trend": "No Change",
             "hsa": "Ector (Odessa), TX - Reeves, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
+          },
+          "48391": {
+            "name": "Refugio",
+            "emergency": 0.56,
+            "emergency_trend": "No Change",
+            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
+            "date": "2026-12-12"
           },
           "48395": {
             "name": "Robertson",
-            "emergency": 0.55,
+            "emergency": 0.62,
             "emergency_trend": "No Change",
             "hsa": "Brazos (Bryan), TX - Washington, TX",
-            "date": "2026-12-05"
-          },
-          "48403": {
-            "name": "Sabine",
-            "emergency": 0.91,
-            "emergency_trend": "Increasing",
-            "hsa": "Nacogdoches, TX - Shelby, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "48413": {
             "name": "Schleicher",
-            "emergency": 0.71,
+            "emergency": 0.75,
             "emergency_trend": "No Change",
             "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
+          },
+          "48417": {
+            "name": "Shackelford",
+            "emergency": 0.39,
+            "emergency_trend": "No Change",
+            "hsa": "Taylor (Abilene), TX - Jones, TX",
+            "date": "2026-12-12"
+          },
+          "48421": {
+            "name": "Sherman",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
           },
           "48441": {
             "name": "Taylor",
-            "emergency": 0.52,
+            "emergency": 0.39,
             "emergency_trend": "No Change",
             "hsa": "Taylor (Abilene), TX - Jones, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "48447": {
             "name": "Throckmorton",
-            "emergency": 0.83,
-            "emergency_trend": "No Change",
-            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
-            "date": "2026-12-05"
-          },
-          "48467": {
-            "name": "Van Zandt",
-            "emergency": 1.2,
+            "emergency": 1.45,
             "emergency_trend": "Increasing",
-            "hsa": "Smith (Tyler), TX - Henderson, TX",
-            "date": "2026-12-05"
+            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
+            "date": "2026-12-12"
           },
-          "48483": {
-            "name": "Wheeler",
-            "emergency": 0.39,
+          "48449": {
+            "name": "Titus",
+            "emergency": 1.08,
             "emergency_trend": "No Change",
-            "hsa": "Gray, TX - Wheeler, TX",
-            "date": "2026-12-05"
+            "hsa": "Titus, TX - Morris, TX",
+            "date": "2026-12-12"
+          },
+          "48459": {
+            "name": "Upshur",
+            "emergency": 1.04,
+            "emergency_trend": "No Change",
+            "hsa": "Gregg (Longview), TX - Rusk, TX",
+            "date": "2026-12-12"
+          },
+          "48477": {
+            "name": "Washington",
+            "emergency": 0.62,
+            "emergency_trend": "No Change",
+            "hsa": "Brazos (Bryan), TX - Washington, TX",
+            "date": "2026-12-12"
           },
           "48487": {
             "name": "Wilbarger",
-            "emergency": 0.72,
+            "emergency": 0.41,
             "emergency_trend": "No Change",
             "hsa": "Wilbarger, TX - Hardeman, TX",
-            "date": "2026-12-05"
-          },
-          "48493": {
-            "name": "Wilson",
-            "emergency": 0.7,
-            "emergency_trend": "Increasing",
-            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
-            "date": "2026-12-05"
-          },
-          "48495": {
-            "name": "Winkler",
-            "emergency": 0.39,
-            "emergency_trend": "No Change",
-            "hsa": "Ector (Odessa), TX - Reeves, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "48497": {
             "name": "Wise",
-            "emergency": 0.93,
-            "emergency_trend": "Increasing",
+            "emergency": 0.9,
+            "emergency_trend": "No Change",
             "hsa": "Denton (Denton), TX - Wise, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48503": {
-            "name": "Young",
-            "emergency": 0.83,
-            "emergency_trend": "No Change",
-            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
-            "date": "2026-12-05"
+          "48003": {
+            "name": "Andrews",
+            "emergency": 2.31,
+            "emergency_trend": "Increasing",
+            "hsa": "Gaines, TX - Andrews, TX",
+            "date": "2026-12-12"
           },
-          "48007": {
-            "name": "Aransas",
-            "emergency": 0.46,
+          "48017": {
+            "name": "Bailey",
+            "emergency": 0.79,
             "emergency_trend": "No Change",
-            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
-            "date": "2026-12-05"
-          },
-          "48021": {
-            "name": "Bastrop",
-            "emergency": 0.49,
-            "emergency_trend": "No Change",
-            "hsa": "Travis (Austin), TX - Williamson, TX",
-            "date": "2026-12-05"
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
           },
           "48033": {
             "name": "Borden",
-            "emergency": 0.74,
+            "emergency": 0.79,
             "emergency_trend": "No Change",
             "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "48035": {
             "name": "Bosque",
-            "emergency": 0.59,
+            "emergency": 0.62,
             "emergency_trend": "No Change",
             "hsa": "McLennan (Waco), TX - Hill, TX",
-            "date": "2026-12-05"
-          },
-          "48043": {
-            "name": "Brewster",
-            "emergency": 0.7,
-            "emergency_trend": "Limited Data",
-            "hsa": "Brewster, TX - Presidio, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "48051": {
             "name": "Burleson",
-            "emergency": 0.55,
+            "emergency": 0.62,
             "emergency_trend": "No Change",
             "hsa": "Brazos (Bryan), TX - Washington, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48061": {
-            "name": "Cameron",
-            "emergency": 0.43,
-            "emergency_trend": "No Change",
-            "hsa": "Cameron (Brownsville), TX - Willacy, TX",
-            "date": "2026-12-05"
-          },
-          "48069": {
-            "name": "Castro",
-            "emergency": 0.32,
-            "emergency_trend": "No Change",
-            "hsa": "Hale, TX - Castro, TX",
-            "date": "2026-12-05"
-          },
-          "48071": {
-            "name": "Chambers",
-            "emergency": 0.68,
-            "emergency_trend": "No Change",
-            "hsa": "Harris (Houston), TX - Fort Bend, TX",
-            "date": "2026-12-05"
-          },
-          "48091": {
-            "name": "Comal",
-            "emergency": 1.06,
-            "emergency_trend": "No Change",
-            "hsa": "Comal, TX",
-            "date": "2026-12-05"
-          },
-          "48093": {
-            "name": "Comanche",
-            "emergency": 1.69,
-            "emergency_trend": "No Change",
-            "hsa": "Erath, TX - Comanche, TX",
-            "date": "2026-12-05"
-          },
-          "48095": {
-            "name": "Concho",
-            "emergency": 0.71,
-            "emergency_trend": "No Change",
-            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
-            "date": "2026-12-05"
-          },
-          "48131": {
-            "name": "Duval",
-            "emergency": 0.46,
-            "emergency_trend": "No Change",
-            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
-            "date": "2026-12-05"
-          },
-          "48133": {
-            "name": "Eastland",
-            "emergency": 0.52,
+          "48059": {
+            "name": "Callahan",
+            "emergency": 0.39,
             "emergency_trend": "No Change",
             "hsa": "Taylor (Abilene), TX - Jones, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48137": {
-            "name": "Edwards",
+          "48065": {
+            "name": "Carson",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48067": {
+            "name": "Cass",
+            "emergency": 1.57,
+            "emergency_trend": "No Change",
+            "hsa": "Harrison (Marshall), TX - Cass, TX",
+            "date": "2026-12-12"
+          },
+          "48075": {
+            "name": "Childress",
             "emergency": 0.79,
             "emergency_trend": "No Change",
-            "hsa": "Kerr, TX - Gillespie, TX",
-            "date": "2026-12-05"
+            "hsa": "Childress, TX - Hall, TX",
+            "date": "2026-12-12"
           },
-          "48141": {
-            "name": "El Paso",
-            "emergency": 0.83,
+          "48085": {
+            "name": "Collin",
+            "emergency": 0.78,
             "emergency_trend": "No Change",
-            "hsa": "El Paso (El Paso), TX - Hudspeth, TX",
-            "date": "2026-12-05"
+            "hsa": "Dallas (Dallas), TX - Collin, TX",
+            "date": "2026-12-12"
           },
-          "48145": {
-            "name": "Falls",
-            "emergency": 0.59,
+          "48089": {
+            "name": "Colorado",
+            "emergency": 1.17,
             "emergency_trend": "No Change",
-            "hsa": "McLennan (Waco), TX - Hill, TX",
-            "date": "2026-12-05"
+            "hsa": "Fayette, TX - Colorado, TX",
+            "date": "2026-12-12"
+          },
+          "48103": {
+            "name": "Crane",
+            "emergency": 0.34,
+            "emergency_trend": "No Change",
+            "hsa": "Ector (Odessa), TX - Reeves, TX",
+            "date": "2026-12-12"
+          },
+          "48105": {
+            "name": "Crockett",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48123": {
+            "name": "DeWitt",
+            "emergency": 0.56,
+            "emergency_trend": "No Change",
+            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
+            "date": "2026-12-12"
+          },
+          "48117": {
+            "name": "Deaf Smith",
+            "emergency": 0.8,
+            "emergency_trend": "No Change",
+            "hsa": "Deaf Smith, TX - Parmer, TX",
+            "date": "2026-12-12"
+          },
+          "48121": {
+            "name": "Denton",
+            "emergency": 0.9,
+            "emergency_trend": "No Change",
+            "hsa": "Denton (Denton), TX - Wise, TX",
+            "date": "2026-12-12"
+          },
+          "48135": {
+            "name": "Ector",
+            "emergency": 0.34,
+            "emergency_trend": "No Change",
+            "hsa": "Ector (Odessa), TX - Reeves, TX",
+            "date": "2026-12-12"
           },
           "48147": {
             "name": "Fannin",
-            "emergency": 0.63,
+            "emergency": 0.73,
             "emergency_trend": "No Change",
             "hsa": "Grayson (Sherman), TX - Fannin, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "48151": {
             "name": "Fisher",
-            "emergency": 0.41,
+            "emergency": 0.34,
             "emergency_trend": "No Change",
             "hsa": "Nolan, TX - Mitchell, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48155": {
-            "name": "Foard",
+          "48157": {
+            "name": "Fort Bend",
+            "emergency": 0.65,
+            "emergency_trend": "No Change",
+            "hsa": "Harris (Houston), TX - Fort Bend, TX",
+            "date": "2026-12-12"
+          },
+          "48179": {
+            "name": "Gray",
+            "emergency": 0.46,
+            "emergency_trend": "No Change",
+            "hsa": "Gray, TX - Wheeler, TX",
+            "date": "2026-12-12"
+          },
+          "48181": {
+            "name": "Grayson",
+            "emergency": 0.73,
+            "emergency_trend": "No Change",
+            "hsa": "Grayson (Sherman), TX - Fannin, TX",
+            "date": "2026-12-12"
+          },
+          "48185": {
+            "name": "Grimes",
+            "emergency": 0.62,
+            "emergency_trend": "No Change",
+            "hsa": "Brazos (Bryan), TX - Washington, TX",
+            "date": "2026-12-12"
+          },
+          "48189": {
+            "name": "Hale",
+            "emergency": 0.68,
+            "emergency_trend": "No Change",
+            "hsa": "Hale, TX - Castro, TX",
+            "date": "2026-12-12"
+          },
+          "48191": {
+            "name": "Hall",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Childress, TX - Hall, TX",
+            "date": "2026-12-12"
+          },
+          "48193": {
+            "name": "Hamilton",
+            "emergency": 0.62,
+            "emergency_trend": "No Change",
+            "hsa": "McLennan (Waco), TX - Hill, TX",
+            "date": "2026-12-12"
+          },
+          "48199": {
+            "name": "Hardin",
+            "emergency": 0.6,
+            "emergency_trend": "No Change",
+            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
+            "date": "2026-12-12"
+          },
+          "48201": {
+            "name": "Harris",
+            "emergency": 0.65,
+            "emergency_trend": "No Change",
+            "hsa": "Harris (Houston), TX - Fort Bend, TX",
+            "date": "2026-12-12"
+          },
+          "48211": {
+            "name": "Hemphill",
+            "emergency": 0.46,
+            "emergency_trend": "No Change",
+            "hsa": "Gray, TX - Wheeler, TX",
+            "date": "2026-12-12"
+          },
+          "48221": {
+            "name": "Hood",
+            "emergency": 0.95,
+            "emergency_trend": "Increasing",
+            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
+            "date": "2026-12-12"
+          },
+          "48239": {
+            "name": "Jackson",
+            "emergency": 0.56,
+            "emergency_trend": "No Change",
+            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
+            "date": "2026-12-12"
+          },
+          "48241": {
+            "name": "Jasper",
+            "emergency": 0.6,
+            "emergency_trend": "No Change",
+            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
+            "date": "2026-12-12"
+          },
+          "48259": {
+            "name": "Kendall",
+            "emergency": 0.64,
+            "emergency_trend": "No Change",
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
+          },
+          "48289": {
+            "name": "Leon",
+            "emergency": 0.84,
+            "emergency_trend": "No Change",
+            "hsa": "Leon, TX - Madison, TX",
+            "date": "2026-12-12"
+          },
+          "48299": {
+            "name": "Llano",
+            "emergency": 0.53,
+            "emergency_trend": "Increasing",
+            "hsa": "Travis (Austin), TX - Williamson, TX",
+            "date": "2026-12-12"
+          },
+          "48319": {
+            "name": "Mason",
+            "emergency": 0.92,
+            "emergency_trend": "No Change",
+            "hsa": "Kerr, TX - Gillespie, TX",
+            "date": "2026-12-12"
+          },
+          "48321": {
+            "name": "Matagorda",
+            "emergency": 0.51,
+            "emergency_trend": "Decreasing",
+            "hsa": "Brazoria (Lake Jackson), TX - Wharton, TX",
+            "date": "2026-12-12"
+          },
+          "48323": {
+            "name": "Maverick",
+            "emergency": 0.19,
+            "emergency_trend": "No Change",
+            "hsa": "Maverick, TX - Val Verde, TX",
+            "date": "2026-12-12"
+          },
+          "48307": {
+            "name": "McCulloch",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48327": {
+            "name": "Menard",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48247": {
+            "name": "Jim Hogg",
+            "emergency": 0.53,
+            "emergency_trend": "No Change",
+            "hsa": "Webb (Laredo), TX - Zapata, TX",
+            "date": "2026-12-12"
+          },
+          "48251": {
+            "name": "Johnson",
+            "emergency": 0.95,
+            "emergency_trend": "Increasing",
+            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
+            "date": "2026-12-12"
+          },
+          "48253": {
+            "name": "Jones",
+            "emergency": 0.39,
+            "emergency_trend": "No Change",
+            "hsa": "Taylor (Abilene), TX - Jones, TX",
+            "date": "2026-12-12"
+          },
+          "48265": {
+            "name": "Kerr",
+            "emergency": 0.92,
+            "emergency_trend": "No Change",
+            "hsa": "Kerr, TX - Gillespie, TX",
+            "date": "2026-12-12"
+          },
+          "48271": {
+            "name": "Kinney",
+            "emergency": 0.19,
+            "emergency_trend": "No Change",
+            "hsa": "Maverick, TX - Val Verde, TX",
+            "date": "2026-12-12"
+          },
+          "48273": {
+            "name": "Kleberg",
+            "emergency": 0.57,
+            "emergency_trend": "No Change",
+            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
+            "date": "2026-12-12"
+          },
+          "48275": {
+            "name": "Knox",
+            "emergency": 1.45,
+            "emergency_trend": "Increasing",
+            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
+            "date": "2026-12-12"
+          },
+          "48293": {
+            "name": "Limestone",
+            "emergency": 0.62,
+            "emergency_trend": "No Change",
+            "hsa": "McLennan (Waco), TX - Hill, TX",
+            "date": "2026-12-12"
+          },
+          "48297": {
+            "name": "Live Oak",
+            "emergency": 0.57,
+            "emergency_trend": "No Change",
+            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
+            "date": "2026-12-12"
+          },
+          "48301": {
+            "name": "Loving",
+            "emergency": 0.76,
+            "emergency_trend": "No Change",
+            "hsa": "El Paso (El Paso), TX - Hudspeth, TX",
+            "date": "2026-12-12"
+          },
+          "48305": {
+            "name": "Lynn",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
+          },
+          "48315": {
+            "name": "Marion",
+            "emergency": 1.57,
+            "emergency_trend": "No Change",
+            "hsa": "Harrison (Marshall), TX - Cass, TX",
+            "date": "2026-12-12"
+          },
+          "48325": {
+            "name": "Medina",
+            "emergency": 0.64,
+            "emergency_trend": "No Change",
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
+          },
+          "48329": {
+            "name": "Midland",
+            "emergency": 0.44,
+            "emergency_trend": "No Change",
+            "hsa": "Midland (Midland), TX - Pecos, TX",
+            "date": "2026-12-12"
+          },
+          "48335": {
+            "name": "Mitchell",
+            "emergency": 0.34,
+            "emergency_trend": "No Change",
+            "hsa": "Nolan, TX - Mitchell, TX",
+            "date": "2026-12-12"
+          },
+          "48341": {
+            "name": "Moore",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48351": {
+            "name": "Newton",
+            "emergency": 0.6,
+            "emergency_trend": "No Change",
+            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
+            "date": "2026-12-12"
+          },
+          "48403": {
+            "name": "Sabine",
+            "emergency": 1.42,
+            "emergency_trend": "Increasing",
+            "hsa": "Nacogdoches, TX - Shelby, TX",
+            "date": "2026-12-12"
+          },
+          "48425": {
+            "name": "Somervell",
+            "emergency": 0.95,
+            "emergency_trend": "Increasing",
+            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
+            "date": "2026-12-12"
+          },
+          "48433": {
+            "name": "Stonewall",
+            "emergency": 0.39,
+            "emergency_trend": "No Change",
+            "hsa": "Taylor (Abilene), TX - Jones, TX",
+            "date": "2026-12-12"
+          },
+          "48435": {
+            "name": "Sutton",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48439": {
+            "name": "Tarrant",
+            "emergency": 0.95,
+            "emergency_trend": "Increasing",
+            "hsa": "Tarrant (Fort Worth), TX - Johnson, TX",
+            "date": "2026-12-12"
+          },
+          "48451": {
+            "name": "Tom Green",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48463": {
+            "name": "Uvalde",
+            "emergency": 0.44,
+            "emergency_trend": "No Change",
+            "hsa": "Uvalde, TX",
+            "date": "2026-12-12"
+          },
+          "48469": {
+            "name": "Victoria",
+            "emergency": 0.56,
+            "emergency_trend": "No Change",
+            "hsa": "Victoria (Victoria), TX - Calhoun, TX",
+            "date": "2026-12-12"
+          },
+          "48479": {
+            "name": "Webb",
+            "emergency": 0.53,
+            "emergency_trend": "No Change",
+            "hsa": "Webb (Laredo), TX - Zapata, TX",
+            "date": "2026-12-12"
+          },
+          "48485": {
+            "name": "Wichita",
+            "emergency": 1.45,
+            "emergency_trend": "Increasing",
+            "hsa": "Wichita (Wichita Falls), TX - Montague, TX",
+            "date": "2026-12-12"
+          },
+          "48489": {
+            "name": "Willacy",
+            "emergency": 0.53,
+            "emergency_trend": "No Change",
+            "hsa": "Cameron (Brownsville), TX - Willacy, TX",
+            "date": "2026-12-12"
+          },
+          "48493": {
+            "name": "Wilson",
+            "emergency": 0.64,
+            "emergency_trend": "No Change",
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
+          },
+          "48000": {
+            "name": "All",
             "emergency": 0.72,
+            "emergency_trend": "Increasing",
+            "hsa": "All",
+            "date": "2026-12-12"
+          },
+          "48013": {
+            "name": "Atascosa",
+            "emergency": 0.64,
+            "emergency_trend": "No Change",
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
+          },
+          "48027": {
+            "name": "Bell",
+            "emergency": 0.52,
+            "emergency_trend": "No Change",
+            "hsa": "Bell (Killeen), TX - Coryell, TX",
+            "date": "2026-12-12"
+          },
+          "48029": {
+            "name": "Bexar",
+            "emergency": 0.64,
+            "emergency_trend": "No Change",
+            "hsa": "Bexar (San Antonio), TX - Guadalupe, TX",
+            "date": "2026-12-12"
+          },
+          "48031": {
+            "name": "Blanco",
+            "emergency": 0.92,
+            "emergency_trend": "No Change",
+            "hsa": "Kerr, TX - Gillespie, TX",
+            "date": "2026-12-12"
+          },
+          "48039": {
+            "name": "Brazoria",
+            "emergency": 0.51,
+            "emergency_trend": "Decreasing",
+            "hsa": "Brazoria (Lake Jackson), TX - Wharton, TX",
+            "date": "2026-12-12"
+          },
+          "48045": {
+            "name": "Briscoe",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48047": {
+            "name": "Brooks",
+            "emergency": 0.57,
+            "emergency_trend": "No Change",
+            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
+            "date": "2026-12-12"
+          },
+          "48055": {
+            "name": "Caldwell",
+            "emergency": 0.43,
+            "emergency_trend": "No Change",
+            "hsa": "Hays (San Marcos), TX - Caldwell, TX",
+            "date": "2026-12-12"
+          },
+          "48071": {
+            "name": "Chambers",
+            "emergency": 0.65,
+            "emergency_trend": "No Change",
+            "hsa": "Harris (Houston), TX - Fort Bend, TX",
+            "date": "2026-12-12"
+          },
+          "48073": {
+            "name": "Cherokee",
+            "emergency": 1.8,
+            "emergency_trend": "Increasing",
+            "hsa": "Anderson, TX - Cherokee, TX",
+            "date": "2026-12-12"
+          },
+          "48079": {
+            "name": "Cochran",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
+          },
+          "48081": {
+            "name": "Coke",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48093": {
+            "name": "Comanche",
+            "emergency": 1.78,
+            "emergency_trend": "No Change",
+            "hsa": "Erath, TX - Comanche, TX",
+            "date": "2026-12-12"
+          },
+          "48095": {
+            "name": "Concho",
+            "emergency": 0.75,
+            "emergency_trend": "No Change",
+            "hsa": "Tom Green (San Angelo), TX - Runnels, TX",
+            "date": "2026-12-12"
+          },
+          "48097": {
+            "name": "Cooke",
+            "emergency": 0.9,
+            "emergency_trend": "No Change",
+            "hsa": "Denton (Denton), TX - Wise, TX",
+            "date": "2026-12-12"
+          },
+          "48113": {
+            "name": "Dallas",
+            "emergency": 0.78,
+            "emergency_trend": "No Change",
+            "hsa": "Dallas (Dallas), TX - Collin, TX",
+            "date": "2026-12-12"
+          },
+          "48125": {
+            "name": "Dickens",
+            "emergency": 0.79,
+            "emergency_trend": "No Change",
+            "hsa": "Lubbock (Lubbock), TX - Hockley, TX",
+            "date": "2026-12-12"
+          },
+          "48129": {
+            "name": "Donley",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48131": {
+            "name": "Duval",
+            "emergency": 0.57,
+            "emergency_trend": "No Change",
+            "hsa": "Nueces (Corpus Christi), TX - San Patricio, TX",
+            "date": "2026-12-12"
+          },
+          "48139": {
+            "name": "Ellis",
+            "emergency": 0.78,
+            "emergency_trend": "No Change",
+            "hsa": "Dallas (Dallas), TX - Collin, TX",
+            "date": "2026-12-12"
+          },
+          "48145": {
+            "name": "Falls",
+            "emergency": 0.62,
+            "emergency_trend": "No Change",
+            "hsa": "McLennan (Waco), TX - Hill, TX",
+            "date": "2026-12-12"
+          },
+          "48153": {
+            "name": "Floyd",
+            "emergency": 0.68,
+            "emergency_trend": "No Change",
+            "hsa": "Hale, TX - Castro, TX",
+            "date": "2026-12-12"
+          },
+          "48159": {
+            "name": "Franklin",
+            "emergency": 1.08,
+            "emergency_trend": "No Change",
+            "hsa": "Titus, TX - Morris, TX",
+            "date": "2026-12-12"
+          },
+          "48161": {
+            "name": "Freestone",
+            "emergency": 0.42,
+            "emergency_trend": "No Change",
+            "hsa": "Navarro, TX - Freestone, TX",
+            "date": "2026-12-12"
+          },
+          "48165": {
+            "name": "Gaines",
+            "emergency": 2.31,
+            "emergency_trend": "Increasing",
+            "hsa": "Gaines, TX - Andrews, TX",
+            "date": "2026-12-12"
+          },
+          "48171": {
+            "name": "Gillespie",
+            "emergency": 0.92,
+            "emergency_trend": "No Change",
+            "hsa": "Kerr, TX - Gillespie, TX",
+            "date": "2026-12-12"
+          },
+          "48195": {
+            "name": "Hansford",
+            "emergency": 1.16,
+            "emergency_trend": "Increasing",
+            "hsa": "Potter (Amarillo), TX - Randall, TX",
+            "date": "2026-12-12"
+          },
+          "48197": {
+            "name": "Hardeman",
+            "emergency": 0.41,
             "emergency_trend": "No Change",
             "hsa": "Wilbarger, TX - Hardeman, TX",
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "48167": {
-            "name": "Galveston",
-            "emergency": 0.51,
+          "48203": {
+            "name": "Harrison",
+            "emergency": 1.57,
             "emergency_trend": "No Change",
-            "hsa": "Galveston, TX",
-            "date": "2026-12-05"
+            "hsa": "Harrison (Marshall), TX - Cass, TX",
+            "date": "2026-12-12"
+          },
+          "48213": {
+            "name": "Henderson",
+            "emergency": 1.23,
+            "emergency_trend": "Increasing",
+            "hsa": "Smith (Tyler), TX - Henderson, TX",
+            "date": "2026-12-12"
+          },
+          "48231": {
+            "name": "Hunt",
+            "emergency": 0.78,
+            "emergency_trend": "No Change",
+            "hsa": "Dallas (Dallas), TX - Collin, TX",
+            "date": "2026-12-12"
+          },
+          "48245": {
+            "name": "Jefferson",
+            "emergency": 0.6,
+            "emergency_trend": "No Change",
+            "hsa": "Jefferson (Beaumont), TX - Orange, TX",
+            "date": "2026-12-12"
           }
         },
         "wastewater_counties": {
-          "Jefferson": {
-            "value": 8.86,
+          "Hardin": {
+            "value": 30.23,
             "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Hidalgo": {
-            "value": 5.62,
-            "sites": 1,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "Hays": {
-            "value": 7.64,
+            "value": 8.47,
             "sites": 2,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "Dallas": {
-            "value": 9.02,
-            "sites": 7,
-            "date": "2026-12-05"
-          },
-          "Hardin": {
-            "value": 25.34,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Anderson": {
-            "value": 12.97,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Wichita": {
-            "value": 13.83,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Webb": {
-            "value": 5.65,
-            "sites": 3,
-            "date": "2026-12-05"
-          },
-          "Tarrant": {
-            "value": 13.4,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Potter": {
-            "value": 5.78,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Randall": {
-            "value": 5.78,
-            "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Montgomery": {
-            "value": 10.08,
+          "Hidalgo": {
+            "value": 5.48,
             "sites": 2,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "Mclennan": {
-            "value": 21.09,
+          "Jefferson": {
+            "value": 5.97,
             "sites": 1,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "Galveston": {
-            "value": 15.59,
+          "Taylor": {
+            "value": 16.01,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Henderson": {
+            "value": 9.22,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Gregg": {
+            "value": 30.89,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Smith": {
+            "value": 14.7,
+            "sites": 2,
+            "date": "2026-12-12"
+          },
+          "Brazos": {
+            "value": 16.98,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Travis": {
+            "value": 9.54,
             "sites": 3,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "Denton": {
-            "value": 16.15,
+            "value": 12.3,
             "sites": 3,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "Collin": {
-            "value": 17.24,
+          "Guadalupe": {
+            "value": 15.15,
             "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Kaufman": {
-            "value": 13.46,
-            "sites": 2,
-            "date": "2026-12-05"
-          },
-          "Cooke": {
-            "value": 15.77,
-            "sites": 1,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "Maverick": {
             "value": 1.0,
             "sites": 1,
-            "date": "2026-12-05"
-          },
-          "Guadalupe": {
-            "value": 1.0,
-            "sites": 1,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
           "Andrews": {
-            "value": 22.56,
+            "value": 17.02,
             "sites": 1,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "Travis": {
-            "value": 13.36,
+          "Cooke": {
+            "value": 15.55,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Dallas": {
+            "value": 8.31,
+            "sites": 7,
+            "date": "2026-12-12"
+          },
+          "Kaufman": {
+            "value": 8.89,
+            "sites": 2,
+            "date": "2026-12-12"
+          },
+          "Collin": {
+            "value": 8.68,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Galveston": {
+            "value": 10.15,
             "sites": 3,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "Brazos": {
-            "value": 12.12,
-            "sites": 1,
-            "date": "2026-12-05"
+          "Harris": {
+            "value": 8.51,
+            "sites": 5,
+            "date": "2026-12-12"
           },
-          "Gregg": {
-            "value": 3.44,
+          "Mclennan": {
+            "value": 23.72,
             "sites": 1,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
           },
-          "Henderson": {
-            "value": 11.17,
-            "sites": 1,
-            "date": "2026-12-05"
+          "Montgomery": {
+            "value": 16.67,
+            "sites": 2,
+            "date": "2026-12-12"
           },
-          "Taylor": {
-            "value": 8.56,
+          "Potter": {
+            "value": 5.49,
             "sites": 1,
-            "date": "2026-12-05"
+            "date": "2026-12-12"
+          },
+          "Randall": {
+            "value": 5.49,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Tarrant": {
+            "value": 13.57,
+            "sites": 1,
+            "date": "2026-12-12"
+          },
+          "Webb": {
+            "value": 3.64,
+            "sites": 3,
+            "date": "2026-12-12"
+          },
+          "Wichita": {
+            "value": 9.55,
+            "sites": 1,
+            "date": "2026-12-12"
           }
         },
         "wastewater_summary": {
-          "date": "2026-12-05",
-          "sites": 39,
-          "population_covered": 7288714,
+          "date": "2026-12-12",
+          "sites": 46,
+          "population_covered": 8434045,
           "reporting_complete": true,
-          "reporting_percent": 87,
-          "expected_sites": 45,
-          "expected_population_covered": 7881251,
-          "latest_available_date": "2026-12-05",
+          "reporting_percent": 96,
+          "expected_sites": 48,
+          "expected_population_covered": 8429833,
+          "latest_available_date": "2026-12-12",
           "reporting_delayed": false
         }
       }
