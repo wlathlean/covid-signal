@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T08:34:31.960674+00:00",
+  "generated_at": "2026-12-27T21:26:47.498400+00:00",
   "states": {
     "WA": {
       "name": "Washington",
@@ -18,8 +18,8 @@
           },
           "percentile": 97.6,
           "trend": "Rising",
-          "age_days": 14,
-          "stale": false,
+          "age_days": 15,
+          "stale": true,
           "history": [
             {
               "date": "2025-12-20",
@@ -349,7 +349,7 @@
           },
           "percentile": 85.7,
           "trend": "Rising",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -571,8 +571,8 @@
           },
           "percentile": 90.0,
           "trend": "Stable",
-          "age_days": 14,
-          "stale": false,
+          "age_days": 15,
+          "stale": true,
           "history": [
             {
               "date": "2026-04-18",
@@ -760,7 +760,7 @@
           },
           "percentile": 69.0,
           "trend": "Rising",
-          "age_days": 49,
+          "age_days": 50,
           "stale": true,
           "history": [
             {
@@ -1147,8 +1147,8 @@
           },
           "percentile": 87.1,
           "trend": "Stable",
-          "age_days": 14,
-          "stale": false,
+          "age_days": 15,
+          "stale": true,
           "history": [
             {
               "date": "2025-12-20",
@@ -1478,7 +1478,7 @@
           },
           "percentile": 80.5,
           "trend": "Rising",
-          "age_days": 7,
+          "age_days": 8,
           "stale": false,
           "history": [
             {
@@ -1700,8 +1700,8 @@
           },
           "percentile": 87.1,
           "trend": "Rising",
-          "age_days": 14,
-          "stale": false,
+          "age_days": 15,
+          "stale": true,
           "history": [
             {
               "date": "2026-04-18",
@@ -1889,7 +1889,7 @@
           },
           "percentile": 37.9,
           "trend": "Stable",
-          "age_days": 28,
+          "age_days": 29,
           "stale": false,
           "history": [
             {
